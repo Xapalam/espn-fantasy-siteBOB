@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:46:25.916159+00:00",
+  "generatedAt": "2026-11-29T13:39:12.278889+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 12,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "SteelerFan9828",
       "home": {
         "score": 50.1,
-        "projectedFinal": 102.7,
-        "winProbability": 0.16,
+        "projectedFinal": 102.0,
+        "winProbability": 0.17,
         "yetToPlay": [
           "Justin Jefferson",
           "Brock Bowers",
@@ -37,8 +37,8 @@
       },
       "away": {
         "score": 57.6,
-        "projectedFinal": 148.6,
-        "winProbability": 0.84,
+        "projectedFinal": 146.4,
+        "winProbability": 0.83,
         "yetToPlay": [
           "Breece Hall",
           "Carnell Tate",
@@ -51,8 +51,8 @@
         "bestStarter": {
           "name": "Steelers D/ST",
           "actual": 26.0,
-          "projected": 6.3,
-          "delta": 19.7
+          "projected": 6.2,
+          "delta": 19.8
         },
         "worstStarter": {
           "name": "Chris Boswell",
@@ -69,8 +69,8 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 33.8,
-        "projectedFinal": 123.1,
-        "winProbability": 0.32,
+        "projectedFinal": 121.7,
+        "winProbability": 0.29,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
@@ -95,15 +95,15 @@
       },
       "away": {
         "score": 63.2,
-        "projectedFinal": 150.5,
-        "winProbability": 0.68,
+        "projectedFinal": 153.3,
+        "winProbability": 0.71,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Drake London",
           "Zay Flowers",
           "Cam Little",
-          "Tyler Shough",
-          "Vikings D/ST"
+          "Vikings D/ST",
+          "Deshaun Watson"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -127,7 +127,7 @@
       "awayOwner": "82Cole47",
       "home": {
         "score": 21.4,
-        "projectedFinal": 117.9,
+        "projectedFinal": 118.0,
         "winProbability": 0.32,
         "yetToPlay": [
           "Chase Brown",
@@ -185,7 +185,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 41.8,
-        "projectedFinal": 112.3,
+        "projectedFinal": 111.9,
         "winProbability": 0.44,
         "yetToPlay": [
           "Christian McCaffrey",
@@ -255,7 +255,7 @@
       "awayOwner": "espn88256878",
       "home": {
         "score": 28.5,
-        "projectedFinal": 149.5,
+        "projectedFinal": 148.0,
         "winProbability": 0.67,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
@@ -283,7 +283,7 @@
       },
       "away": {
         "score": 62.6,
-        "projectedFinal": 121.9,
+        "projectedFinal": 121.6,
         "winProbability": 0.33,
         "yetToPlay": [
           "Ashton Jeanty",

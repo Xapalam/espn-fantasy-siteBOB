@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:24:04.686214+00:00",
+  "generatedAt": "2026-11-30T15:55:42.852843+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 12,
   "events": [
@@ -9,8 +9,17 @@
       "player": "DeVonta Smith",
       "position": "WR",
       "actual": 43.0,
-      "projected": 14.39827453,
+      "projected": 14.28322695,
       "line": "Eric Brotmann benched DeVonta Smith, who scored 43.0 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Eric Brotmann",
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "actual": 42.0,
+      "projected": 13.10039349,
+      "line": "Rhamondre Stevenson crushed his projection: 42.0 actual vs 13.1 projected, playing for Eric Brotmann."
     },
     {
       "type": "benched",
@@ -18,7 +27,7 @@
       "player": "Caleb Williams",
       "position": "QB",
       "actual": 25.3,
-      "projected": 15.99548614,
+      "projected": 15.90220674,
       "line": "ESPNfan83795608 benched Caleb Williams, who scored 25.3 anyway."
     },
     {
@@ -27,8 +36,26 @@
       "player": "Jahmyr Gibbs",
       "position": "RB",
       "actual": 48.2,
-      "projected": 25.60778578,
-      "line": "Jahmyr Gibbs crushed his projection: 48.2 actual vs 25.6 projected, playing for 82Cole47."
+      "projected": 26.1766196,
+      "line": "Jahmyr Gibbs crushed his projection: 48.2 actual vs 26.2 projected, playing for 82Cole47."
+    },
+    {
+      "type": "under",
+      "owner": "espnfan7338848211",
+      "player": "Ja'Marr Chase",
+      "position": "WR",
+      "actual": 2.5,
+      "projected": 23.53514246,
+      "line": "Ja'Marr Chase bombed his projection: 2.5 actual vs 23.5 projected, playing for espnfan7338848211."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "actual": 19.9,
+      "projected": 13.97034489,
+      "line": "ESPNfan83795608 benched Omarion Hampton, who scored 19.9 anyway."
     },
     {
       "type": "over",
@@ -36,8 +63,26 @@
       "player": "Steelers D/ST",
       "position": "D/ST",
       "actual": 26.0,
-      "projected": 6.26269004,
-      "line": "Steelers D/ST crushed his projection: 26.0 actual vs 6.3 projected, playing for SteelerFan9828."
+      "projected": 6.69680466,
+      "line": "Steelers D/ST crushed his projection: 26.0 actual vs 6.7 projected, playing for SteelerFan9828."
+    },
+    {
+      "type": "over",
+      "owner": "Eric Brotmann",
+      "player": "Jonathan Taylor",
+      "position": "RB",
+      "actual": 32.9,
+      "projected": 14.02736734,
+      "line": "Jonathan Taylor crushed his projection: 32.9 actual vs 14.0 projected, playing for Eric Brotmann."
+    },
+    {
+      "type": "benched",
+      "owner": "Doakes22",
+      "player": "Ollie Gordon II",
+      "position": "RB",
+      "actual": 18.3,
+      "projected": 13.95141147,
+      "line": "Doakes22 benched Ollie Gordon II, who scored 18.3 anyway."
     },
     {
       "type": "benched",
@@ -45,53 +90,8 @@
       "player": "Christian Watson",
       "position": "WR",
       "actual": 16.5,
-      "projected": 14.1208321,
+      "projected": 13.56412146,
       "line": "Doakes22 benched Christian Watson, who scored 16.5 anyway."
-    },
-    {
-      "type": "over",
-      "owner": "espn88256878",
-      "player": "Javonte Williams",
-      "position": "RB",
-      "actual": 33.3,
-      "projected": 17.08999463,
-      "line": "Javonte Williams crushed his projection: 33.3 actual vs 17.1 projected, playing for espn88256878."
-    },
-    {
-      "type": "benched",
-      "owner": "RGM2215",
-      "player": "Makai Lemon",
-      "position": "WR",
-      "actual": 16.1,
-      "projected": 7.30269165,
-      "line": "RGM2215 benched Makai Lemon, who scored 16.1 anyway."
-    },
-    {
-      "type": "benched",
-      "owner": "espnfan7338848211",
-      "player": "Kyle Monangai",
-      "position": "RB",
-      "actual": 15.9,
-      "projected": 7.78694473,
-      "line": "espnfan7338848211 benched Kyle Monangai, who scored 15.9 anyway."
-    },
-    {
-      "type": "over",
-      "owner": "82Cole47",
-      "player": "Rome Odunze",
-      "position": "WR",
-      "actual": 26.7,
-      "projected": 10.90722379,
-      "line": "Rome Odunze crushed his projection: 26.7 actual vs 10.9 projected, playing for 82Cole47."
-    },
-    {
-      "type": "over",
-      "owner": "espnfan7338848211",
-      "player": "D'Andre Swift",
-      "position": "RB",
-      "actual": 29.2,
-      "projected": 14.03436916,
-      "line": "D'Andre Swift crushed his projection: 29.2 actual vs 14.0 projected, playing for espnfan7338848211."
     }
   ]
 }

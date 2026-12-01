@@ -1,288 +1,227 @@
 {
-  "generatedAt": "2026-11-30T21:08:14.911604+00:00",
+  "generatedAt": "2026-12-01T22:56:40.949406+00:00",
   "seasonId": 2026,
-  "matchupPeriodId": 12,
+  "matchupPeriodId": 13,
   "matchups": [
     {
-      "homeOwner": "Doakes22",
-      "awayOwner": "SteelerFan9828",
-      "home": {
-        "score": 76.8,
-        "projectedFinal": 76.8,
-        "winProbability": 0.01,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Ollie Gordon II",
-          "benchedPoints": 18.3,
-          "started": "Saquon Barkley",
-          "startedPoints": 0.7,
-          "margin": 17.6
-        },
-        "bestStarter": {
-          "name": "Bills D/ST",
-          "actual": 6.0,
-          "projected": 4.0,
-          "delta": 2.0
-        },
-        "worstStarter": {
-          "name": "Saquon Barkley",
-          "actual": 0.7,
-          "projected": 14.2,
-          "delta": -13.5
-        }
-      },
-      "away": {
-        "score": 121.8,
-        "projectedFinal": 139.4,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "Chuba Hubbard"
-        ],
-        "worstMistake": {
-          "benched": "DK Metcalf",
-          "benchedPoints": 12.6,
-          "started": "Antonio Williams",
-          "startedPoints": 7.2,
-          "margin": 5.4
-        },
-        "bestStarter": {
-          "name": "Steelers D/ST",
-          "actual": 26.0,
-          "projected": 6.7,
-          "delta": 19.3
-        },
-        "worstStarter": {
-          "name": "Breece Hall",
-          "actual": 2.3,
-          "projected": 13.8,
-          "delta": -11.5
-        }
-      },
-      "familyName": null,
-      "analysis": "SteelerFan9828 leads Doakes22 by 45.0."
-    },
-    {
       "homeOwner": "kconley5",
-      "awayOwner": "espnfan7338848211",
+      "awayOwner": "Doakes22",
       "home": {
-        "score": 108.8,
-        "projectedFinal": 108.8,
-        "winProbability": 0.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Elic Ayomanor",
-          "benchedPoints": 10.8,
-          "started": "Tee Higgins",
-          "startedPoints": 0.0,
-          "margin": 10.8
-        },
-        "bestStarter": {
-          "name": "Bijan Robinson",
-          "actual": 26.3,
-          "projected": 17.8,
-          "delta": 8.5
-        },
-        "worstStarter": {
-          "name": "Derrick Henry",
-          "actual": 9.6,
-          "projected": 14.6,
-          "delta": -5.0
-        }
-      },
-      "away": {
-        "score": 153.9,
-        "projectedFinal": 153.9,
-        "winProbability": 1.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Germie Bernard",
-          "benchedPoints": 6.8,
-          "started": "Ja'Marr Chase",
-          "startedPoints": 2.5,
-          "margin": 4.3
-        },
-        "bestStarter": {
-          "name": "D'Andre Swift",
-          "actual": 29.2,
-          "projected": 14.2,
-          "delta": 15.0
-        },
-        "worstStarter": {
-          "name": "Ja'Marr Chase",
-          "actual": 2.5,
-          "projected": 23.5,
-          "delta": -21.0
-        }
-      },
-      "familyName": null,
-      "analysis": "espnfan7338848211 leads kconley5 by 45.1."
-    },
-    {
-      "homeOwner": "ESPNFAN6437471416",
-      "awayOwner": "82Cole47",
-      "home": {
-        "score": 98.4,
-        "projectedFinal": 98.4,
-        "winProbability": 0.0,
-        "yetToPlay": [],
+        "score": 0.0,
+        "projectedFinal": 117.9,
+        "winProbability": 0.55,
+        "yetToPlay": [
+          "Bijan Robinson",
+          "Nico Collins",
+          "Tee Higgins",
+          "Harold Fannin Jr.",
+          "Jakobi Meyers",
+          "Jared Goff",
+          "Broncos D/ST",
+          "Jadarian Price",
+          "Jake Bates"
+        ],
         "worstMistake": null,
-        "bestStarter": {
-          "name": "49ers D/ST",
-          "actual": 16.0,
-          "projected": 7.4,
-          "delta": 8.6
-        },
-        "worstStarter": {
-          "name": "Chase Brown",
-          "actual": 4.0,
-          "projected": 16.4,
-          "delta": -12.4
-        }
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 153.8,
-        "projectedFinal": 153.8,
-        "winProbability": 1.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Marvin Harrison Jr.",
-          "benchedPoints": 16.3,
-          "started": "Quinshon Judkins",
-          "startedPoints": 8.6,
-          "margin": 7.7
-        },
-        "bestStarter": {
-          "name": "Jahmyr Gibbs",
-          "actual": 48.2,
-          "projected": 26.2,
-          "delta": 22.0
-        },
-        "worstStarter": {
-          "name": "Josh Allen",
-          "actual": 3.5,
-          "projected": 18.1,
-          "delta": -14.5
-        }
+        "score": 0.0,
+        "projectedFinal": 108.8,
+        "winProbability": 0.45,
+        "yetToPlay": [
+          "Justin Jefferson",
+          "Brock Bowers",
+          "George Pickens",
+          "Christian Watson",
+          "Brandon Aubrey",
+          "Ollie Gordon II",
+          "Jonah Coleman",
+          "Bills D/ST",
+          "Kirk Cousins"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "82Cole47 leads ESPNFAN6437471416 by 55.4."
+      "analysis": "kconley5 leads Doakes22 by 0.0."
     },
     {
-      "homeOwner": "RGM2215",
-      "awayOwner": "Eric Brotmann",
+      "homeOwner": "SteelerFan9828",
+      "awayOwner": "ESPNFAN6437471416",
       "home": {
-        "score": 107.8,
-        "projectedFinal": 107.8,
-        "winProbability": 0.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Makai Lemon",
-          "benchedPoints": 16.1,
-          "started": "Josh Downs",
-          "startedPoints": 2.3,
-          "margin": 13.8
-        },
-        "bestStarter": {
-          "name": "T.J. Hockenson",
-          "actual": 18.3,
-          "projected": 10.9,
-          "delta": 7.4
-        },
-        "worstStarter": {
-          "name": "Texans D/ST",
-          "actual": 1.0,
-          "projected": 7.0,
-          "delta": -6.0
-        }
+        "score": 0.0,
+        "projectedFinal": 101.0,
+        "winProbability": 0.56,
+        "yetToPlay": [
+          "Amon-Ra St. Brown",
+          "Breece Hall",
+          "Carnell Tate",
+          "Joe Burrow",
+          "George Kittle",
+          "Steelers D/ST",
+          "Chris Boswell",
+          "Chuba Hubbard",
+          "Antonio Williams"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 170.2,
-        "projectedFinal": 170.2,
-        "winProbability": 1.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "DeVonta Smith",
-          "benchedPoints": 43.0,
-          "started": "Matthew Golden",
-          "startedPoints": 4.9,
-          "margin": 38.1
-        },
-        "bestStarter": {
-          "name": "Rhamondre Stevenson",
-          "actual": 42.0,
-          "projected": 13.1,
-          "delta": 28.9
-        },
-        "worstStarter": {
-          "name": "Matthew Golden",
-          "actual": 4.9,
-          "projected": 16.0,
-          "delta": -11.1
-        }
+        "score": 0.0,
+        "projectedFinal": 91.7,
+        "winProbability": 0.44,
+        "yetToPlay": [
+          "James Cook III",
+          "Chase Brown",
+          "Rashee Rice",
+          "Cam Skattebo",
+          "DJ Moore",
+          "Dallas Goedert",
+          "Trevor Lawrence",
+          "Spencer Shrader",
+          "49ers D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Eric Brotmann leads RGM2215 by 62.4."
+      "analysis": "SteelerFan9828 leads ESPNFAN6437471416 by 0.0."
     },
     {
-      "homeOwner": "ESPNfan83795608",
+      "homeOwner": "espnfan7338848211",
+      "awayOwner": "RGM2215",
+      "home": {
+        "score": 0.0,
+        "projectedFinal": 108.2,
+        "winProbability": 0.48,
+        "yetToPlay": [
+          "Ja'Marr Chase",
+          "Kenneth Walker III",
+          "Drake London",
+          "D'Andre Swift",
+          "Sam LaPorta",
+          "Jordan Mason",
+          "Cam Little",
+          "Tyler Shough",
+          "Vikings D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "away": {
+        "score": 0.0,
+        "projectedFinal": 111.3,
+        "winProbability": 0.52,
+        "yetToPlay": [
+          "Christian McCaffrey",
+          "Malik Nabers",
+          "Travis Etienne Jr.",
+          "Jameson Williams",
+          "Dak Prescott",
+          "Josh Downs",
+          "T.J. Hockenson",
+          "Texans D/ST",
+          "Cameron Dicker"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "familyName": null,
+      "analysis": "espnfan7338848211 leads RGM2215 by 0.0."
+    },
+    {
+      "homeOwner": "82Cole47",
+      "awayOwner": "ESPNfan83795608",
+      "home": {
+        "score": 0.0,
+        "projectedFinal": 131.4,
+        "winProbability": 0.47,
+        "yetToPlay": [
+          "Jahmyr Gibbs",
+          "Trey McBride",
+          "Josh Allen",
+          "Quinshon Judkins",
+          "Rome Odunze",
+          "Tony Pollard",
+          "Ka'imi Fairbairn",
+          "Deebo Samuel Sr.",
+          "Lions D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "away": {
+        "score": 0.0,
+        "projectedFinal": 138.4,
+        "winProbability": 0.53,
+        "yetToPlay": [
+          "Jaxon Smith-Njigba",
+          "Chris Olave",
+          "Bucky Irving",
+          "Jayden Daniels",
+          "Mike Evans",
+          "Will Reichard",
+          "Blake Corum",
+          "Chig Okonkwo",
+          "Commanders D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "familyName": null,
+      "analysis": "82Cole47 leads ESPNfan83795608 by 0.0."
+    },
+    {
+      "homeOwner": "Eric Brotmann",
       "awayOwner": "espn88256878",
       "home": {
-        "score": 119.0,
-        "projectedFinal": 140.0,
-        "winProbability": 0.94,
+        "score": 0.0,
+        "projectedFinal": 94.3,
+        "winProbability": 0.39,
         "yetToPlay": [
-          "Bucky Irving"
+          "Jonathan Taylor",
+          "CeeDee Lamb",
+          "Kyren Williams",
+          "Isaiah Likely",
+          "Rhamondre Stevenson",
+          "Matthew Golden",
+          "C.J. Stroud",
+          "Jason Sanders",
+          "Jets D/ST"
         ],
-        "worstMistake": {
-          "benched": "Caleb Williams",
-          "benchedPoints": 25.3,
-          "started": "Jayden Daniels",
-          "startedPoints": 7.1,
-          "margin": 18.2
-        },
-        "bestStarter": {
-          "name": "Blake Corum",
-          "actual": 28.5,
-          "projected": 14.1,
-          "delta": 14.4
-        },
-        "worstStarter": {
-          "name": "Jayden Daniels",
-          "actual": 7.1,
-          "projected": 21.9,
-          "delta": -14.8
-        }
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 100.0,
-        "projectedFinal": 119.4,
-        "winProbability": 0.06,
+        "score": 0.0,
+        "projectedFinal": 114.7,
+        "winProbability": 0.61,
         "yetToPlay": [
+          "Javonte Williams",
           "Tetairoa McMillan",
+          "Stefon Diggs",
+          "Patrick Mahomes",
+          "Travis Kelce",
+          "Zach Charbonnet",
+          "Tyler Bass",
+          "Jacory Croskey-Merritt",
           "Buccaneers D/ST"
         ],
-        "worstMistake": {
-          "benched": "Jacory Croskey-Merritt",
-          "benchedPoints": 15.7,
-          "started": "Zach Charbonnet",
-          "startedPoints": 10.0,
-          "margin": 5.7
-        },
-        "bestStarter": {
-          "name": "Javonte Williams",
-          "actual": 33.3,
-          "projected": 17.0,
-          "delta": 16.3
-        },
-        "worstStarter": {
-          "name": "Patrick Mahomes",
-          "actual": 7.2,
-          "projected": 17.3,
-          "delta": -10.1
-        }
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "ESPNfan83795608 leads espn88256878 by 19.0."
+      "analysis": "Eric Brotmann leads espn88256878 by 0.0."
     }
   ],
   "recentLines": [

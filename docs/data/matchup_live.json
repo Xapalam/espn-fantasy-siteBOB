@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:56:40.949406+00:00",
+  "generatedAt": "2026-12-02T05:38:51.943757+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -52,18 +52,18 @@
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 0.0,
-        "projectedFinal": 101.0,
-        "winProbability": 0.56,
+        "projectedFinal": 122.1,
+        "winProbability": 0.66,
         "yetToPlay": [
           "Amon-Ra St. Brown",
-          "Breece Hall",
+          "Emeka Egbuka",
           "Carnell Tate",
           "Joe Burrow",
           "George Kittle",
           "Steelers D/ST",
           "Chris Boswell",
           "Chuba Hubbard",
-          "Antonio Williams"
+          "Dylan Sampson"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -72,7 +72,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 91.7,
-        "winProbability": 0.44,
+        "winProbability": 0.34,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",

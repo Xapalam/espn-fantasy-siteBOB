@@ -24,44 +24,44 @@
           "wins": 4
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 5,
+          "losses": 6,
           "percentage": 0.0,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 5,
+          "streakLength": 6,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 0
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 1421.6799999999998,
-          "pointsFor": 1241.5,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 1587.5199999999998,
+          "pointsFor": 1318.34,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         }
       },
-      "playoffSeed": 9,
-      "points_for": 1241.5,
-      "points_against": 1421.6799999999998,
+      "playoffSeed": 10,
+      "points_for": 1318.34,
+      "points_against": 1587.5199999999998,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "roster": [
         {
@@ -272,7 +272,7 @@
           "name": "Denzel Boston",
           "position": "WR",
           "proTeam": "CLE",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Boston was selected by the Browns in the second round of April's draft. He is a big receiver with terrific ball skills and touchdown-scoring upside. He's not the fastest, but that didn't stop him from producing 62-plus receptions, 830-plus yards and nine-plus TDs during both of his seasons as a starter at Washington. He handled 45% of his team's air yards in 2025 (highest in this rookie class). Boston dropped only four of 209 career targets (1.9% drop rate is fourth best in this WR class) and has the look of a reliable possession receiver. He'll begin his career battling Jerry Jeudy, Harold Fannin Jr. and fellow rookie KC Concepcion for targets in a Cleveland offense yet to sort out its quarterback situation. Boston is a fine late-round-upside flier.",
           "currentSeason": {
             "points": 105.3,
@@ -518,24 +518,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 1,
-          "percentage": 0.8,
+          "percentage": 0.8333333333333334,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 5
+        },
+        "division": {
+          "gamesBack": 0.0,
+          "losses": 4,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 4
-        },
-        "division": {
-          "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 0.0,
-          "pointsFor": 0.0,
-          "streakLength": 1,
-          "streakType": "LOSS",
-          "ties": 0,
-          "wins": 7
+          "wins": 8
         },
         "home": {
           "gamesBack": 0.0,
@@ -551,19 +551,19 @@
         "overall": {
           "gamesBack": 0.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1255.3399999999997,
-          "pointsFor": 1402.36,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 1353.7599999999998,
+          "pointsFor": 1556.1999999999998,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         }
       },
       "playoffSeed": 2,
-      "points_for": 1402.36,
-      "points_against": 1255.3399999999997,
-      "wins": 7,
+      "points_for": 1556.1999999999998,
+      "points_against": 1353.7599999999998,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "roster": [
@@ -1027,23 +1027,23 @@
       "record": {
         "away": {
           "gamesBack": 0.0,
-          "losses": 3,
-          "percentage": 0.4,
+          "losses": 4,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 2
         },
         "division": {
-          "gamesBack": 1.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
+          "gamesBack": 2.0,
+          "losses": 6,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 6
         },
@@ -1059,22 +1059,22 @@
           "wins": 4
         },
         "overall": {
-          "gamesBack": 1.0,
-          "losses": 5,
-          "percentage": 0.5454545454545454,
-          "pointsAgainst": 1281.1399999999999,
-          "pointsFor": 1323.68,
+          "gamesBack": 2.0,
+          "losses": 6,
+          "percentage": 0.5,
+          "pointsAgainst": 1429.84,
+          "pointsFor": 1433.3400000000001,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 6
         }
       },
-      "playoffSeed": 5,
-      "points_for": 1323.68,
-      "points_against": 1281.1399999999999,
+      "playoffSeed": 6,
+      "points_for": 1433.3400000000001,
+      "points_against": 1429.84,
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
       "roster": [
         {
@@ -1185,11 +1185,11 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "The reigning NFL Offensive Rookie of the Year, McMillan is a candidate to make the leap into the \"elite\" conversation at wide receiver this season. The 2025 eighth overall pick was very busy as a rookie (top 15 among WRs in snaps, routes, target share, targets, yards, end zone targets and touchdowns) and, while he finished 16th among receivers in fantasy points (22nd PPG), he lacked upside, producing only one top-10 outing (Week 9). Improving on a 56% catch rate will be key in Year 2, though that would require improvement from Bryce Young. McMillan, 23, remains positioned as Carolina's clear top target and, though Young's limitations may cap his ceiling a bit, McMillan's talent/usage combo supplies him with top-10 upside. He's safest as a midrange fantasy WR2.",
           "currentSeason": {
-            "points": 150.1,
-            "pointsPerGame": 15.010000000000002,
+            "points": 163.8,
+            "pointsPerGame": 14.890909090909092,
             "stats": {
-              "rec": 55.0,
-              "recYds": 731.0,
+              "rec": 61.0,
+              "recYds": 808.0,
               "recTD": 4.0,
               "fumblesLost": 1.0
             }
@@ -1398,14 +1398,14 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "After missing nearly the entire first half of 2025, Coker passed Xavier Legette and took on a larger offensive role opposite Tetairoa McMillan. From Week 8 onward (11 games, including the playoffs), Coker played 73% of the snaps and handled a 17.8% target share. The fantasy output was inconsistent (below 11.5 points in seven games), but he peaked down the stretch (more than 14 points in four of his final six, including a 9-134-1 showing against the Rams in the playoffs). Coker's strong finish is encouraging, though his rookie season went similarly (14-plus points three times, but under 11 in the other nine games). A healthy 2026 could get Coker to the next level, but flex production is his likely ceiling as long as McMillan is commanding one-quarter (if not more) of the targets in Carolina's Bryce Young-led offense.",
           "currentSeason": {
-            "points": 95.0,
-            "pointsPerGame": 10.555555555555555,
+            "points": 123.2,
+            "pointsPerGame": 12.32,
             "stats": {
               "rushAtt": 2.0,
               "rushYds": 0.0,
-              "rec": 35.0,
-              "recYds": 440.0,
-              "recTD": 3.0,
+              "rec": 41.0,
+              "recYds": 602.0,
+              "recTD": 4.0,
               "fumblesLost": 1.0
             }
           },
@@ -1544,8 +1544,8 @@
           "injuryStatus": null,
           "seasonOutlook": "A middling, matchups-driven D/ST last season, the Buccaneers saw much change among their linebacker corps during the offseason. Lavonte David retired, and the team drafted Rueben Bain Jr. 15th overall and signed Alex Anzalone and Christian Rozeboom. Take a wait-and-see approach to how the new personnel jells, especially since the Buccaneers get a tough opening matchup in a road game against the Bengals.",
           "currentSeason": {
-            "points": 92.0,
-            "pointsPerGame": 9.2,
+            "points": 88.0,
+            "pointsPerGame": 8.0,
             "stats": {}
           },
           "priorSeason": {
@@ -1569,24 +1569,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 1,
-          "percentage": 0.8333333333333334,
+          "percentage": 0.8571428571428571,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "WIN",
+          "ties": 0,
+          "wins": 6
+        },
+        "division": {
+          "gamesBack": 0.0,
+          "losses": 4,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 5
-        },
-        "division": {
-          "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 0.0,
-          "pointsFor": 0.0,
-          "streakLength": 1,
-          "streakType": "LOSS",
-          "ties": 0,
-          "wins": 7
+          "wins": 8
         },
         "home": {
           "gamesBack": 0.0,
@@ -1602,19 +1602,19 @@
         "overall": {
           "gamesBack": 0.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1273.6000000000004,
-          "pointsFor": 1414.02,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 1382.4200000000003,
+          "pointsFor": 1567.92,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         }
       },
       "playoffSeed": 1,
-      "points_for": 1414.02,
-      "points_against": 1273.6000000000004,
-      "wins": 7,
+      "points_for": 1567.92,
+      "points_against": 1382.4200000000003,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "roster": [
@@ -1652,7 +1652,7 @@
           "name": "Kenneth Walker III",
           "position": "RB",
           "proTeam": "KC",
-          "injuryStatus": "OUT",
+          "injuryStatus": "ACTIVE",
           "seasonOutlook": "Walker signed with the Chiefs after spending his first four NFL seasons with the Seahawks. The reigning Super Bowl MVP and PFF's highest-graded running back from 2025, Walker is poised for feature-back duties in a good, Andy Reid-led offense. Having worked in a committee most of last season, Walker was limited to only five touchdowns and 11.3 fantasy points per game (both career lows), but he still generated 252 touches and a career-high 1,309 yards. He has yet to finish a season better than 18th in fantasy points (12th on a per-game basis) and has missed at least two games in three of four seasons in the league, but the 25-year-old's ability to contribute at a high level as a rusher and receiver is enough to position him as, at least, a fringe RB1 in 2026.",
           "currentSeason": {
             "points": 196.4,
@@ -1904,7 +1904,7 @@
           "name": "Tyler Shough",
           "position": "QB",
           "proTeam": "NO",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "OUT",
           "seasonOutlook": "One of the surprise second-half breakout players of 2025, Shough scored 17-plus fantasy points in seven of his nine full games, including six straight to end the season. The 2025 second-round pick was a solid producer with his arm (250.1 passing yards per game) and his legs (19.3 rushing yards per game and three TDs). Shough didn't show a high ceiling (he never reached 22 fantasy points in a game), though that can be traced to a shaky supporting cast. That's an area that should be better in 2026 with Travis Etienne Jr. and No. 8 overall pick Jordyn Tyson (once healthy) joining the team. He's still unproven, but Shough enters Year 2 (same as coach Kellen Moore) as an intriguing fantasy breakout candidate. He's worth a look in the later rounds.",
           "currentSeason": {
             "points": 183.12,
@@ -2022,7 +2022,7 @@
           "name": "Deshaun Watson",
           "position": "QB",
           "proTeam": "CLE",
-          "injuryStatus": "OUT",
+          "injuryStatus": "INJURY_RESERVE",
           "seasonOutlook": "Watson will return to the field this season after a disastrous four years in Cleveland. A top-six fantasy QB (points per game) during each of his first four NFL seasons, Watson has appeared in a total of 19 games since joining the Browns, averaging a poor 13.1 fantasy points during the span. A torn Achilles suffered in Week 7 of 2024 (followed by tearing it again less than three months later) cost Watson all of 2025. Now 30 years old, with a young, unproven supporting cast and having not been a factor since 2020, Watson will open the season as Cleveland's starter, but he's a long shot to return to fantasy relevance. He should be considered only in superflex formats.",
           "currentSeason": {
             "points": 156.72,
@@ -2069,44 +2069,44 @@
           "wins": 3
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 0.0,
-          "pointsFor": 0.0,
-          "streakLength": 1,
-          "streakType": "WIN",
-          "ties": 0,
-          "wins": 4
-        },
-        "home": {
-          "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.2,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
           "streakType": "LOSS",
           "ties": 0,
+          "wins": 4
+        },
+        "home": {
+          "gamesBack": 0.0,
+          "losses": 5,
+          "percentage": 0.16666666666666666,
+          "pointsAgainst": 0.0,
+          "pointsFor": 0.0,
+          "streakLength": 2,
+          "streakType": "LOSS",
+          "ties": 0,
           "wins": 1
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 1372.3600000000001,
-          "pointsFor": 1228.26,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 1542.6000000000001,
+          "pointsFor": 1336.1,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         }
       },
-      "playoffSeed": 10,
-      "points_for": 1228.26,
-      "points_against": 1372.3600000000001,
+      "playoffSeed": 9,
+      "points_for": 1336.1,
+      "points_against": 1542.6000000000001,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "roster": [
         {
@@ -2463,7 +2463,7 @@
           "name": "Kimani Vidal",
           "position": "RB",
           "proTeam": "LAC",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "DOUBTFUL",
           "seasonOutlook": "Returning for his third year with the Chargers, Vidal is set to compete with newcomer Keaton Mitchell for change-of-pace touches behind Omarion Hampton. Vidal had some big moments in 2025, clearing 17 fantasy points in four games, but the notable disclaimer here is that Hampton was sidelined for all of those outings. In fact, Vidal scored only 4.1 fantasy PPG in his other nine games. The 2024 sixth-round pick is a fine depth player who showed he can handle big workloads when needed, but he'll be worth rostering only should Hampton miss time and, even then, Mitchell figures to play a role.",
           "currentSeason": {
             "points": 61.5,
@@ -2572,24 +2572,24 @@
         "away": {
           "gamesBack": 0.0,
           "losses": 2,
-          "percentage": 0.6,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "LOSS",
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 3
+          "wins": 4
         },
         "division": {
           "gamesBack": 3.0,
           "losses": 7,
-          "percentage": 0.36363636363636365,
+          "percentage": 0.4166666666666667,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 4,
-          "streakType": "LOSS",
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 4
+          "wins": 5
         },
         "home": {
           "gamesBack": 0.0,
@@ -2605,19 +2605,19 @@
         "overall": {
           "gamesBack": 3.0,
           "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 1386.76,
-          "pointsFor": 1393.62,
-          "streakLength": 4,
-          "streakType": "LOSS",
+          "percentage": 0.4166666666666667,
+          "pointsAgainst": 1494.6,
+          "pointsFor": 1563.86,
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 4
+          "wins": 5
         }
       },
       "playoffSeed": 7,
-      "points_for": 1393.62,
-      "points_against": 1386.76,
-      "wins": 4,
+      "points_for": 1563.86,
+      "points_against": 1494.6,
+      "wins": 5,
       "losses": 7,
       "ties": 0,
       "roster": [
@@ -2716,7 +2716,7 @@
           "name": "Kyren Williams",
           "position": "RB",
           "proTeam": "LAR",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Williams continues to produce at a high level as the Rams' lead back. The 2022 fifth-round pick has produced 1,350-plus scrimmage yards in three straight seasons (including a career-high 1,533 in 2025), and he's one of 11 backs in NFL history who have scored 13-plus touchdowns in three of his first four seasons. Williams' carry share actually dropped quite a bit last season, but it was mostly offset by a boost in both rushing and receiving efficiency, and he still averaged a healthy 15.5 fantasy points. Williams doesn't do much as a receiver (he has never cleared 36 catches in a season), but his overall usage and scoring potential in the Rams' elite offense is enough to make the 26-year-old a solid RB2 option.",
           "currentSeason": {
             "points": 180.8,
@@ -2750,7 +2750,7 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "proTeam": "JAX",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Tuten is positioned to take over lead-back duties in Jacksonville following the offseason departure of Travis Etienne Jr. Tuten played sparingly as a rookie, totaling 83 carries and 14 targets in 15 games. He cleared 10 touches in only one game (a 15-touch, 74-yard effort in Week 11), but he did find the end zone in all four games in which he had at least eight touches. The 2025 fourth-round pick will see some scoring regression (seven TDs on 93 touches), but he flashed in limited work, can contribute as a rusher and receiver, is working in a good offense and has only journeyman Chris Rodriguez Jr. and passing-down specialist LeQuint Allen Jr. as his competition. Tuten is still unproven, but the 23-year-old has a path to a breakout season.",
           "currentSeason": {
             "points": 155.8,
@@ -3076,44 +3076,44 @@
           "wins": 6
         },
         "division": {
-          "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.6363636363636364,
+          "gamesBack": 1.0,
+          "losses": 5,
+          "percentage": 0.5833333333333334,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 4,
-          "streakType": "WIN",
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 7
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 3,
-          "percentage": 0.25,
+          "losses": 4,
+          "percentage": 0.2,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 1
         },
         "overall": {
-          "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1348.2,
-          "pointsFor": 1337.0199999999998,
-          "streakLength": 4,
-          "streakType": "WIN",
+          "gamesBack": 1.0,
+          "losses": 5,
+          "percentage": 0.5833333333333334,
+          "pointsAgainst": 1502.1000000000001,
+          "pointsFor": 1445.8399999999997,
+          "streakLength": 1,
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 7
         }
       },
-      "playoffSeed": 3,
-      "points_for": 1337.0199999999998,
-      "points_against": 1348.2,
+      "playoffSeed": 4,
+      "points_for": 1445.8399999999997,
+      "points_against": 1502.1000000000001,
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "roster": [
         {
@@ -3249,7 +3249,7 @@
           "name": "Tee Higgins",
           "position": "WR",
           "proTeam": "CIN",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Higgins may be overshadowed by teammate Ja'Marr Chase, but that hasn't stopped the veteran receiver from playing a key role near the goal line in the Bengals' pass-friendly offense. Despite missing seven games over the past two seasons, Higgins sits eighth among receivers in end zone targets (24) and fourth in touchdowns (21) during the span. The 2020 second-round pick finished both seasons in the top 20 in fantasy points (overall and per game). Durability (he hasn't played a full season since 2020) and a limited target share are concerns here, but Higgins' combination of talent and role in a Joe Burrow-led offense are enough to allow fringe-WR2 production.",
           "currentSeason": {
             "points": 183.7,
@@ -3601,44 +3601,44 @@
           "wins": 2
         },
         "division": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 1,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         },
         "home": {
           "gamesBack": 0.0,
-          "losses": 4,
-          "percentage": 0.3333333333333333,
+          "losses": 5,
+          "percentage": 0.2857142857142857,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
           "streakLength": 1,
-          "streakType": "WIN",
+          "streakType": "LOSS",
           "ties": 0,
           "wins": 2
         },
         "overall": {
-          "gamesBack": 3.0,
-          "losses": 7,
-          "percentage": 0.36363636363636365,
-          "pointsAgainst": 1337.34,
-          "pointsFor": 1277.3600000000001,
-          "streakLength": 1,
+          "gamesBack": 4.0,
+          "losses": 8,
+          "percentage": 0.3333333333333333,
+          "pointsAgainst": 1491.1799999999998,
+          "pointsFor": 1375.7800000000002,
+          "streakLength": 2,
           "streakType": "LOSS",
           "ties": 0,
           "wins": 4
         }
       },
       "playoffSeed": 8,
-      "points_for": 1277.3600000000001,
-      "points_against": 1337.34,
+      "points_for": 1375.7800000000002,
+      "points_against": 1491.1799999999998,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "roster": [
         {
@@ -3838,7 +3838,7 @@
           "name": "Parker Washington",
           "position": "WR",
           "proTeam": "JAX",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "A strong finish to the 2025 season has made Washington one of the fascinating breakout candidates of 2026. Though he's primarily worked as a situational/depth player since being drafted in the sixth round in 2023, Washington has flashed when asked to play a bigger role. In 21 games since the start of 2024 in which he had a route participation above 50%, Washington handled a 20% target share and averaged 12.2 fantasy PPG. He surprisingly emerged as Jacksonville's top target late last season, which included a stretch of four straight games with at least nine targets and 19 fantasy points to end the season. The 24-year-old appears to have cemented a big role in Jacksonville, though Jakobi Meyers, Brian Thomas Jr. and perhaps Travis Hunter will battle him for snaps and targets. Washington should be targeted for your flex spot.",
           "currentSeason": {
             "points": 156.1,
@@ -3868,7 +3868,7 @@
           "name": "Josh Jacobs",
           "position": "RB",
           "proTeam": "GB",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Jacobs' 2025 season can be split in two parts: pre-injury and post-injury. While healthy during his first nine games, Jacobs picked up where he left off from a terrific 2024 debut season with Green Bay, averaging 21.1 touches and 19.6 fantasy points while scoring 11 TDs. After missing all but 11 snaps during Weeks 11 and 12, Jacobs returned and wasn't quite the same, averaging 14.6 touches and 11.3 points while totaling three touchdowns in his final five games. But Jacobs, 28, was still effective overall (PFF's fourth-highest-graded back) and has a clear grasp on lead-back duties in a good Green Bay offense that has afforded him 30 touchdowns (fifth most in the NFL) in 32 games. He's a fine back-end RB1 when active, but a likely suspension makes him less valuable on draft day.He's worth a mid-round flier until the dust settles.",
           "currentSeason": {
             "points": 43.8,
@@ -3967,7 +3967,7 @@
           "name": "Brock Purdy",
           "position": "QB",
           "proTeam": "SF",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Purdy enters his fifth NFL season looking to rebound after injuries caused him to appear in only nine games in 2025. The good news is Purdy played well, scoring 17-plus fantasy points in seven of the nine games, including 26-plus points in three straight games during Weeks 15-17. A highly effective passer and solid contributor as a rusher, Purdy has quietly finished in the top 10 in fantasy points per game in each of the past three seasons. With a good supporting cast led by Christian McCaffrey, George Kittle and free agent additions Mike Evans and Deebo Samuel, Purdy is an underrated mid-to-back-end QB1 in 2026.",
           "currentSeason": {
             "points": 225.16,
@@ -4123,21 +4123,21 @@
           "percentage": 1.0,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 5,
+          "streakLength": 6,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 5
+          "wins": 6
         },
         "division": {
           "gamesBack": 0.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
+          "percentage": 0.6666666666666666,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
+          "streakLength": 4,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         },
         "home": {
           "gamesBack": 0.0,
@@ -4153,19 +4153,19 @@
         "overall": {
           "gamesBack": 0.0,
           "losses": 4,
-          "percentage": 0.6363636363636364,
-          "pointsAgainst": 1369.74,
-          "pointsFor": 1305.62,
-          "streakLength": 3,
+          "percentage": 0.6666666666666666,
+          "pointsAgainst": 1446.58,
+          "pointsFor": 1471.4599999999998,
+          "streakLength": 4,
           "streakType": "WIN",
           "ties": 0,
-          "wins": 7
+          "wins": 8
         }
       },
-      "playoffSeed": 4,
-      "points_for": 1305.62,
-      "points_against": 1369.74,
-      "wins": 7,
+      "playoffSeed": 3,
+      "points_for": 1471.4599999999998,
+      "points_against": 1446.58,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "roster": [
@@ -4273,15 +4273,15 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Egbuka is a fascinating evaluation following a rookie season that couldn't have started much better (five TDs and 20.5 fantasy PPG during his first five games), but that fell apart from there (one TD and 7.8 PPG during his final 12 games). By season's end, Egbuka sat in the top 10 in targets and air yards, but a horrific 49% catch rate led to a 34th-place finish in fantasy PPG. The good news is that, with Mike Evans out of the picture and Chris Godwin now 30 years old, Egbuka has a shot to emerge as Baker Mayfield's No. 1 target. The 2025 first-round pick is a strong bet for a leap forward and should be viewed as a WR2 with the potential for a full-on breakout.",
           "currentSeason": {
-            "points": 81.8,
-            "pointsPerGame": 10.225,
+            "points": 102.2,
+            "pointsPerGame": 11.355555555555556,
             "stats": {
               "rushAtt": 3.0,
               "rushYds": 12.0,
               "rushTD": 1.0,
-              "rec": 33.0,
-              "recYds": 296.0,
-              "recTD": 2.0
+              "rec": 40.0,
+              "recYds": 370.0,
+              "recTD": 3.0
             }
           },
           "priorSeason": {
@@ -4513,14 +4513,14 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Hubbard is coming off a disappointing 2025 campaign in which he battled injury and lost lead-back duties to Rico Dowdle. The veteran was limited to 734 yards on 164 touches (he cleared 275 touches and 1,100 yards in 2023 and 2024), and he ranked 64th among 65 qualified backs in forced missed tackle rate and elusive rating, per PFF. Still in his prime at age 27, a bounce-back season is possible, especially with Dowdle gone and unproven Jonathon Brooks as his competition for touches. Hubbard should be considered a flex/bench option.",
           "currentSeason": {
-            "points": 206.8,
-            "pointsPerGame": 20.68,
+            "points": 250.8,
+            "pointsPerGame": 22.8,
             "stats": {
-              "rushAtt": 188.0,
-              "rushYds": 831.0,
-              "rushTD": 9.0,
-              "rec": 31.0,
-              "recYds": 247.0,
+              "rushAtt": 213.0,
+              "rushYds": 1029.0,
+              "rushTD": 12.0,
+              "rec": 35.0,
+              "recYds": 269.0,
               "recTD": 2.0
             }
           },
@@ -4546,13 +4546,13 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Young has yet to find his way to any sort of fantasy relevance during his first three NFL seasons. The 2023 No. 1 draft pick has yet to finish a season better than 20th in passing yards, 10th in rushing yards or 24th in fantasy points per game. Efficiency has been a problem, as last season's career-high 6.3 yards per attempt was barely up from 2024 and still among the worst in the NFL. Young's 47.6 QBR last season ranked 22nd among 28 qualified quarterbacks. Perhaps the 25-year-old will make a leap in top target Tetairoa McMillan's second season and Brad Idzik's debut as the offensive playcaller, but it will be asking a lot to expect QB1 production. Young is best viewed as a fringe QB2 in 12-team leagues.",
           "currentSeason": {
-            "points": 170.64,
-            "pointsPerGame": 17.064,
+            "points": 190.8,
+            "pointsPerGame": 17.345454545454547,
             "stats": {
-              "passAtt": 368.0,
-              "passCmp": 225.0,
-              "passYds": 2651.0,
-              "passTD": 18.0,
+              "passAtt": 397.0,
+              "passCmp": 247.0,
+              "passYds": 2955.0,
+              "passTD": 20.0,
               "int": 7.0,
               "rushAtt": 14.0,
               "rushYds": 46.0,
@@ -4651,41 +4651,41 @@
         "division": {
           "gamesBack": 2.0,
           "losses": 6,
-          "percentage": 0.45454545454545453,
+          "percentage": 0.5,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 3,
-          "streakType": "LOSS",
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 5
+          "wins": 6
         },
         "home": {
           "gamesBack": 0.0,
           "losses": 5,
-          "percentage": 0.16666666666666666,
+          "percentage": 0.2857142857142857,
           "pointsAgainst": 0.0,
           "pointsFor": 0.0,
-          "streakLength": 2,
-          "streakType": "LOSS",
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 1
+          "wins": 2
         },
         "overall": {
           "gamesBack": 2.0,
           "losses": 6,
-          "percentage": 0.45454545454545453,
-          "pointsAgainst": 1268.8600000000001,
-          "pointsFor": 1391.58,
-          "streakLength": 3,
-          "streakType": "LOSS",
+          "percentage": 0.5,
+          "pointsAgainst": 1378.5200000000002,
+          "pointsFor": 1540.28,
+          "streakLength": 1,
+          "streakType": "WIN",
           "ties": 0,
-          "wins": 5
+          "wins": 6
         }
       },
-      "playoffSeed": 6,
-      "points_for": 1391.58,
-      "points_against": 1268.8600000000001,
-      "wins": 5,
+      "playoffSeed": 5,
+      "points_for": 1540.28,
+      "points_against": 1378.5200000000002,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
       "roster": [
@@ -4793,14 +4793,14 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Irving enters his third season coming off a disappointing 2025 campaign in which he missed seven games and struggled with efficiency. After averaging 5.42 yards per carry and producing 1,514 yards and eight touchdowns as a rookie, Irving fell to 3.40 YPC (fourth worst among qualified RBs), 865 yards and four touchdowns in 2025. He failed to clear 4.2 YPC in any of his 10 outings and had zero carries inside the opponent's 5 yard line. The 24-year-old remains positioned as the lead back in Tampa Bay, but the combination of his small frame (5-foot-9, 192 pounds) and the arrival of Kenneth Gainwell (not to mention Sean Tucker at the goal line) suggest he might play a lesser role moving forward. Irving should be valued as a back-end RB2.",
           "currentSeason": {
-            "points": 178.1,
-            "pointsPerGame": 17.810000000000002,
+            "points": 207.8,
+            "pointsPerGame": 18.89090909090909,
             "stats": {
-              "rushAtt": 185.0,
-              "rushYds": 893.0,
-              "rushTD": 8.0,
-              "rec": 25.0,
-              "recYds": 138.0,
+              "rushAtt": 200.0,
+              "rushYds": 1037.0,
+              "rushTD": 10.0,
+              "rec": 27.0,
+              "recYds": 151.0,
               "recTD": 1.0,
               "fumblesLost": 2.0
             }
@@ -5942,65 +5942,65 @@
       "playoffTierType": "NONE",
       "home": {
         "teamId": 1,
-        "totalPoints": 0.0
+        "totalPoints": 76.84
       },
       "away": {
         "teamId": 9,
-        "totalPoints": 0.0
+        "totalPoints": 165.84
       },
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
       "home": {
         "teamId": 7,
-        "totalPoints": 0.0
+        "totalPoints": 108.82
       },
       "away": {
         "teamId": 4,
-        "totalPoints": 0.0
+        "totalPoints": 153.9
       },
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
       "home": {
         "teamId": 8,
-        "totalPoints": 0.0
+        "totalPoints": 98.42
       },
       "away": {
         "teamId": 2,
-        "totalPoints": 0.0
+        "totalPoints": 153.84
       },
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
       "home": {
         "teamId": 5,
-        "totalPoints": 0.0
+        "totalPoints": 107.84
       },
       "away": {
         "teamId": 6,
-        "totalPoints": 0.0
+        "totalPoints": 170.24
       },
-      "winner": "UNDECIDED"
+      "winner": "AWAY"
     },
     {
       "matchupPeriodId": 12,
       "playoffTierType": "NONE",
       "home": {
         "teamId": 10,
-        "totalPoints": 0.0
+        "totalPoints": 148.7
       },
       "away": {
         "teamId": 3,
-        "totalPoints": 0.0
+        "totalPoints": 109.66
       },
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 13,
@@ -6141,7 +6141,7 @@
     "activatedDate": 1786630093003,
     "createdAsLeagueType": 3,
     "currentLeagueType": 0,
-    "currentMatchupPeriod": 12,
+    "currentMatchupPeriod": 13,
     "finalScoringPeriod": 17,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -6151,13 +6151,13 @@
     "isToBeDeleted": false,
     "isViewable": false,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 12,
+    "latestScoringPeriod": 13,
     "previousSeasons": [],
-    "requestedMatchupPeriodId": 12,
-    "standingsUpdateDate": 1796027902291,
+    "requestedMatchupPeriodId": 13,
+    "standingsUpdateDate": 1796114846154,
     "teamsJoined": 10,
-    "transactionScoringPeriod": 12,
-    "waiverLastExecutionDate": 1796027902223,
+    "transactionScoringPeriod": 13,
+    "waiverLastExecutionDate": 1796114846035,
     "waiverProcessStatus": {
       "2026-09-16T07:11:50.770+00:00": 2,
       "2026-09-23T07:53:44.335+00:00": 5,

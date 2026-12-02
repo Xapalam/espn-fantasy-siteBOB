@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-11-30T21:03:31.264865+00:00",
+  "generatedAt": "2026-12-02T05:05:42.002642+00:00",
   "seasonId": 2026,
   "lastWeek": {
-    "matchupPeriodId": 11,
-    "matchups": [
-      {
-        "homeOwner": "espnfan7338848211",
-        "awayOwner": "Doakes22",
-        "homeScore": 104.38,
-        "awayScore": 115.9,
-        "winner": "Doakes22",
-        "loser": "espnfan7338848211",
-        "recap": "Doakes22 beat espnfan7338848211 115.9-104.4."
-      },
-      {
-        "homeOwner": "82Cole47",
-        "awayOwner": "SteelerFan9828",
-        "homeScore": 98.96,
-        "awayScore": 133.0,
-        "winner": "SteelerFan9828",
-        "loser": "82Cole47",
-        "recap": "SteelerFan9828 beat 82Cole47 133.0-99.0."
-      },
-      {
-        "homeOwner": "Eric Brotmann",
-        "awayOwner": "kconley5",
-        "homeScore": 96.96,
-        "awayScore": 119.06,
-        "winner": "kconley5",
-        "loser": "Eric Brotmann",
-        "recap": "kconley5 beat Eric Brotmann 119.1-97.0."
-      },
-      {
-        "homeOwner": "espn88256878",
-        "awayOwner": "ESPNFAN6437471416",
-        "homeScore": 164.06,
-        "awayScore": 105.24,
-        "winner": "espn88256878",
-        "loser": "ESPNFAN6437471416",
-        "recap": "espn88256878 beat ESPNFAN6437471416 164.1-105.2."
-      },
-      {
-        "homeOwner": "ESPNfan83795608",
-        "awayOwner": "RGM2215",
-        "homeScore": 111.64,
-        "awayScore": 121.7,
-        "winner": "RGM2215",
-        "loser": "ESPNfan83795608",
-        "recap": "RGM2215 beat ESPNfan83795608 121.7-111.6."
-      }
-    ]
-  },
-  "thisWeek": {
     "matchupPeriodId": 12,
     "matchups": [
       {
         "homeOwner": "Doakes22",
         "awayOwner": "SteelerFan9828",
-        "homeRecord": "4-7",
-        "awayRecord": "7-4",
-        "preview": "Doakes22 (4-7) vs SteelerFan9828 (7-4)."
+        "homeScore": 76.84,
+        "awayScore": 165.84,
+        "winner": "SteelerFan9828",
+        "loser": "Doakes22",
+        "recap": "SteelerFan9828 beat Doakes22 165.8-76.8."
       },
       {
         "homeOwner": "kconley5",
         "awayOwner": "espnfan7338848211",
-        "homeRecord": "7-4",
-        "awayRecord": "7-4",
-        "preview": "kconley5 (7-4) vs espnfan7338848211 (7-4)."
+        "homeScore": 108.82,
+        "awayScore": 153.9,
+        "winner": "espnfan7338848211",
+        "loser": "kconley5",
+        "recap": "espnfan7338848211 beat kconley5 153.9-108.8."
       },
       {
         "homeOwner": "ESPNFAN6437471416",
         "awayOwner": "82Cole47",
-        "homeRecord": "4-7",
-        "awayRecord": "7-4",
-        "preview": "ESPNFAN6437471416 (4-7) vs 82Cole47 (7-4)."
+        "homeScore": 98.42,
+        "awayScore": 153.84,
+        "winner": "82Cole47",
+        "loser": "ESPNFAN6437471416",
+        "recap": "82Cole47 beat ESPNFAN6437471416 153.8-98.4."
       },
       {
         "homeOwner": "RGM2215",
         "awayOwner": "Eric Brotmann",
-        "homeRecord": "4-7",
-        "awayRecord": "4-7",
-        "preview": "RGM2215 (4-7) vs Eric Brotmann (4-7)."
+        "homeScore": 107.84,
+        "awayScore": 170.24,
+        "winner": "Eric Brotmann",
+        "loser": "RGM2215",
+        "recap": "Eric Brotmann beat RGM2215 170.2-107.8."
       },
       {
         "homeOwner": "ESPNfan83795608",
         "awayOwner": "espn88256878",
-        "homeRecord": "5-6",
-        "awayRecord": "6-5",
-        "preview": "ESPNfan83795608 (5-6) vs espn88256878 (6-5)."
+        "homeScore": 148.7,
+        "awayScore": 109.66,
+        "winner": "ESPNfan83795608",
+        "loser": "espn88256878",
+        "recap": "ESPNfan83795608 beat espn88256878 148.7-109.7."
+      }
+    ]
+  },
+  "thisWeek": {
+    "matchupPeriodId": 13,
+    "matchups": [
+      {
+        "homeOwner": "kconley5",
+        "awayOwner": "Doakes22",
+        "homeRecord": "7-5",
+        "awayRecord": "4-8",
+        "preview": "kconley5 (7-5) vs Doakes22 (4-8)."
+      },
+      {
+        "homeOwner": "SteelerFan9828",
+        "awayOwner": "ESPNFAN6437471416",
+        "homeRecord": "8-4",
+        "awayRecord": "4-8",
+        "preview": "SteelerFan9828 (8-4) vs ESPNFAN6437471416 (4-8)."
+      },
+      {
+        "homeOwner": "espnfan7338848211",
+        "awayOwner": "RGM2215",
+        "homeRecord": "8-4",
+        "awayRecord": "4-8",
+        "preview": "espnfan7338848211 (8-4) vs RGM2215 (4-8)."
+      },
+      {
+        "homeOwner": "82Cole47",
+        "awayOwner": "ESPNfan83795608",
+        "homeRecord": "8-4",
+        "awayRecord": "6-6",
+        "preview": "82Cole47 (8-4) vs ESPNfan83795608 (6-6)."
+      },
+      {
+        "homeOwner": "Eric Brotmann",
+        "awayOwner": "espn88256878",
+        "homeRecord": "5-7",
+        "awayRecord": "6-6",
+        "preview": "Eric Brotmann (5-7) vs espn88256878 (6-6)."
       }
     ]
   }

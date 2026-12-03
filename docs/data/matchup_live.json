@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:38:51.943757+00:00",
+  "generatedAt": "2026-12-03T04:04:50.729549+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 0.0,
-        "projectedFinal": 117.9,
-        "winProbability": 0.55,
+        "projectedFinal": 104.7,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Bijan Robinson",
           "Nico Collins",
@@ -27,8 +27,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 108.8,
-        "winProbability": 0.45,
+        "projectedFinal": 109.1,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Justin Jefferson",
           "Brock Bowers",
@@ -71,7 +71,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 91.7,
+        "projectedFinal": 91.8,
         "winProbability": 0.34,
         "yetToPlay": [
           "James Cook III",
@@ -96,8 +96,8 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 0.0,
-        "projectedFinal": 108.2,
-        "winProbability": 0.48,
+        "projectedFinal": 124.8,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Kenneth Walker III",
@@ -106,8 +106,8 @@
           "Sam LaPorta",
           "Jordan Mason",
           "Cam Little",
-          "Tyler Shough",
-          "Vikings D/ST"
+          "Vikings D/ST",
+          "Cam Ward"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -115,8 +115,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 111.3,
-        "winProbability": 0.52,
+        "projectedFinal": 111.2,
+        "winProbability": 0.43,
         "yetToPlay": [
           "Christian McCaffrey",
           "Malik Nabers",
@@ -140,7 +140,7 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 0.0,
-        "projectedFinal": 131.4,
+        "projectedFinal": 134.0,
         "winProbability": 0.47,
         "yetToPlay": [
           "Jahmyr Gibbs",
@@ -151,7 +151,7 @@
           "Tony Pollard",
           "Ka'imi Fairbairn",
           "Deebo Samuel Sr.",
-          "Lions D/ST"
+          "Bengals D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -159,7 +159,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 138.4,
+        "projectedFinal": 139.9,
         "winProbability": 0.53,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
@@ -170,7 +170,7 @@
           "Will Reichard",
           "Blake Corum",
           "Chig Okonkwo",
-          "Commanders D/ST"
+          "Eagles D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -184,18 +184,18 @@
       "awayOwner": "espn88256878",
       "home": {
         "score": 0.0,
-        "projectedFinal": 94.3,
-        "winProbability": 0.39,
+        "projectedFinal": 112.0,
+        "winProbability": 0.48,
         "yetToPlay": [
-          "Jonathan Taylor",
           "CeeDee Lamb",
           "Kyren Williams",
+          "Bhayshul Tuten",
           "Isaiah Likely",
           "Rhamondre Stevenson",
           "Matthew Golden",
           "C.J. Stroud",
-          "Jason Sanders",
-          "Jets D/ST"
+          "Drew Stevens",
+          "Packers D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -203,16 +203,16 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 114.7,
-        "winProbability": 0.61,
+        "projectedFinal": 116.6,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Javonte Williams",
           "Tetairoa McMillan",
           "Stefon Diggs",
-          "Patrick Mahomes",
           "Travis Kelce",
           "Zach Charbonnet",
           "Tyler Bass",
+          "Jordan Love",
           "Jacory Croskey-Merritt",
           "Buccaneers D/ST"
         ],

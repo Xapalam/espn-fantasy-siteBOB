@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:05:04.569011+00:00",
+  "generatedAt": "2026-12-04T05:26:00.730338+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 0.0,
-        "projectedFinal": 104.7,
+        "projectedFinal": 115.6,
         "winProbability": 0.48,
         "yetToPlay": [
           "Bijan Robinson",
           "Nico Collins",
-          "Tee Higgins",
           "Harold Fannin Jr.",
           "Jakobi Meyers",
           "Jared Goff",
           "Broncos D/ST",
           "Jadarian Price",
-          "Jake Bates"
+          "Jake Bates",
+          "Aaron Jones Sr."
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -27,18 +27,18 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 109.1,
+        "projectedFinal": 118.6,
         "winProbability": 0.52,
         "yetToPlay": [
           "Justin Jefferson",
-          "Brock Bowers",
           "George Pickens",
           "Christian Watson",
           "Brandon Aubrey",
           "Ollie Gordon II",
           "Jonah Coleman",
           "Bills D/ST",
-          "Kirk Cousins"
+          "Kirk Cousins",
+          "AJ Barner"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -53,7 +53,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 122.1,
-        "winProbability": 0.66,
+        "winProbability": 0.64,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Emeka Egbuka",
@@ -70,37 +70,45 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 91.8,
-        "winProbability": 0.34,
+        "score": 9.2,
+        "projectedFinal": 97.5,
+        "winProbability": 0.36,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
-          "Rashee Rice",
           "Cam Skattebo",
           "DJ Moore",
-          "Dallas Goedert",
-          "Trevor Lawrence",
-          "Spencer Shrader",
-          "49ers D/ST"
+          "Brock Purdy",
+          "49ers D/ST",
+          "Hunter Henry",
+          "Cairo Santos"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Rashee Rice",
+          "actual": 9.2,
+          "projected": 10.3,
+          "delta": -1.1
+        },
+        "worstStarter": {
+          "name": "Rashee Rice",
+          "actual": 9.2,
+          "projected": 10.3,
+          "delta": -1.1
+        }
       },
       "familyName": null,
-      "analysis": "SteelerFan9828 leads ESPNFAN6437471416 by 0.0."
+      "analysis": "ESPNFAN6437471416 leads SteelerFan9828 by 9.2."
     },
     {
       "homeOwner": "espnfan7338848211",
       "awayOwner": "RGM2215",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 124.8,
-        "winProbability": 0.57,
+        "score": 19.0,
+        "projectedFinal": 125.4,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Ja'Marr Chase",
-          "Kenneth Walker III",
           "Drake London",
           "D'Andre Swift",
           "Sam LaPorta",
@@ -110,30 +118,49 @@
           "Cam Ward"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Kenneth Walker III",
+          "actual": 19.0,
+          "projected": 18.4,
+          "delta": 0.6
+        },
+        "worstStarter": {
+          "name": "Kenneth Walker III",
+          "actual": 19.0,
+          "projected": 18.4,
+          "delta": 0.6
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 111.2,
-        "winProbability": 0.43,
+        "score": 16.6,
+        "projectedFinal": 112.4,
+        "winProbability": 0.42,
         "yetToPlay": [
           "Christian McCaffrey",
-          "Malik Nabers",
           "Travis Etienne Jr.",
           "Jameson Williams",
           "Dak Prescott",
-          "Josh Downs",
+          "Makai Lemon",
           "T.J. Hockenson",
           "Texans D/ST",
           "Cameron Dicker"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Josh Downs",
+          "actual": 16.6,
+          "projected": 7.2,
+          "delta": 9.4
+        },
+        "worstStarter": {
+          "name": "Josh Downs",
+          "actual": 16.6,
+          "projected": 7.2,
+          "delta": 9.4
+        }
       },
       "familyName": null,
-      "analysis": "espnfan7338848211 leads RGM2215 by 0.0."
+      "analysis": "espnfan7338848211 leads RGM2215 by 2.4."
     },
     {
       "homeOwner": "82Cole47",
@@ -141,7 +168,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 134.0,
-        "winProbability": 0.47,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
@@ -158,9 +185,9 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 139.9,
-        "winProbability": 0.53,
+        "score": 13.0,
+        "projectedFinal": 137.6,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Chris Olave",
@@ -168,28 +195,36 @@
           "Jayden Daniels",
           "Mike Evans",
           "Will Reichard",
-          "Blake Corum",
           "Chig Okonkwo",
           "Eagles D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Blake Corum",
+          "actual": 13.0,
+          "projected": 15.3,
+          "delta": -2.3
+        },
+        "worstStarter": {
+          "name": "Blake Corum",
+          "actual": 13.0,
+          "projected": 15.3,
+          "delta": -2.3
+        }
       },
       "familyName": null,
-      "analysis": "82Cole47 leads ESPNfan83795608 by 0.0."
+      "analysis": "ESPNfan83795608 leads 82Cole47 by 13.0."
     },
     {
       "homeOwner": "Eric Brotmann",
       "awayOwner": "espn88256878",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 112.0,
-        "winProbability": 0.48,
+        "score": 2.5,
+        "projectedFinal": 115.2,
+        "winProbability": 0.52,
         "yetToPlay": [
           "CeeDee Lamb",
-          "Kyren Williams",
-          "Bhayshul Tuten",
+          "DeVonta Smith",
           "Isaiah Likely",
           "Rhamondre Stevenson",
           "Matthew Golden",
@@ -198,30 +233,49 @@
           "Packers D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Kyren Williams",
+          "actual": 2.5,
+          "projected": 16.0,
+          "delta": -13.5
+        },
+        "worstStarter": {
+          "name": "Kyren Williams",
+          "actual": 2.5,
+          "projected": 16.0,
+          "delta": -13.5
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 116.6,
-        "winProbability": 0.52,
+        "score": 6.4,
+        "projectedFinal": 111.9,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Javonte Williams",
           "Tetairoa McMillan",
           "Stefon Diggs",
-          "Travis Kelce",
           "Zach Charbonnet",
           "Tyler Bass",
           "Jordan Love",
-          "Jacory Croskey-Merritt",
-          "Buccaneers D/ST"
+          "Buccaneers D/ST",
+          "Chris Rodriguez Jr."
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Travis Kelce",
+          "actual": 6.4,
+          "projected": 11.1,
+          "delta": -4.7
+        },
+        "worstStarter": {
+          "name": "Travis Kelce",
+          "actual": 6.4,
+          "projected": 11.1,
+          "delta": -4.7
+        }
       },
       "familyName": null,
-      "analysis": "Eric Brotmann leads espn88256878 by 0.0."
+      "analysis": "espn88256878 leads Eric Brotmann by 3.9."
     }
   ],
   "recentLines": [

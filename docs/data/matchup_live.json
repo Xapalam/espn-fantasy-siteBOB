@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:50:04.596457+00:00",
+  "generatedAt": "2026-12-05T13:35:55.211235+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 0.0,
-        "projectedFinal": 115.6,
+        "projectedFinal": 116.1,
         "winProbability": 0.48,
         "yetToPlay": [
           "Bijan Robinson",
@@ -27,7 +27,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 118.6,
+        "projectedFinal": 119.3,
         "winProbability": 0.52,
         "yetToPlay": [
           "Justin Jefferson",
@@ -52,8 +52,8 @@
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 0.0,
-        "projectedFinal": 122.1,
-        "winProbability": 0.64,
+        "projectedFinal": 122.5,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Emeka Egbuka",
@@ -71,13 +71,13 @@
       },
       "away": {
         "score": 9.2,
-        "projectedFinal": 97.5,
-        "winProbability": 0.36,
+        "projectedFinal": 111.1,
+        "winProbability": 0.44,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
-          "Cam Skattebo",
           "DJ Moore",
+          "Josh Jacobs",
           "Brock Purdy",
           "49ers D/ST",
           "Hunter Henry",
@@ -105,8 +105,8 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 19.0,
-        "projectedFinal": 125.4,
-        "winProbability": 0.58,
+        "projectedFinal": 124.7,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Drake London",
@@ -133,8 +133,8 @@
       },
       "away": {
         "score": 16.6,
-        "projectedFinal": 112.4,
-        "winProbability": 0.42,
+        "projectedFinal": 113.0,
+        "winProbability": 0.43,
         "yetToPlay": [
           "Christian McCaffrey",
           "Travis Etienne Jr.",
@@ -167,8 +167,8 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 0.0,
-        "projectedFinal": 134.0,
-        "winProbability": 0.48,
+        "projectedFinal": 121.7,
+        "winProbability": 0.42,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
@@ -186,8 +186,8 @@
       },
       "away": {
         "score": 13.0,
-        "projectedFinal": 137.6,
-        "winProbability": 0.52,
+        "projectedFinal": 137.7,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Chris Olave",
@@ -220,7 +220,7 @@
       "awayOwner": "espn88256878",
       "home": {
         "score": 2.5,
-        "projectedFinal": 115.2,
+        "projectedFinal": 115.5,
         "winProbability": 0.52,
         "yetToPlay": [
           "CeeDee Lamb",
@@ -248,7 +248,7 @@
       },
       "away": {
         "score": 6.4,
-        "projectedFinal": 111.9,
+        "projectedFinal": 111.7,
         "winProbability": 0.48,
         "yetToPlay": [
           "Javonte Williams",

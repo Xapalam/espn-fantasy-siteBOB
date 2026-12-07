@@ -1,34 +1,97 @@
 {
-  "generatedAt": "2026-12-04T05:25:59.424973+00:00",
+  "generatedAt": "2026-12-07T15:55:38.023410+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "events": [
     {
-      "type": "under",
-      "owner": "Eric Brotmann",
-      "player": "Kyren Williams",
-      "position": "RB",
-      "actual": 2.5,
-      "projected": 16.04507954,
-      "line": "Kyren Williams bombed his projection: 2.5 actual vs 16.0 projected, playing for Eric Brotmann."
-    },
-    {
       "type": "benched",
-      "owner": "espn88256878",
-      "player": "Patrick Mahomes",
-      "position": "QB",
-      "actual": 13.2,
-      "projected": 14.56340535,
-      "line": "espn88256878 benched Patrick Mahomes, who scored 13.2 anyway."
+      "owner": "Doakes22",
+      "player": "Saquon Barkley",
+      "position": "RB",
+      "actual": 23.8,
+      "projected": 12.79797388,
+      "line": "Doakes22 benched Saquon Barkley, who scored 23.8 anyway."
     },
     {
       "type": "over",
-      "owner": "RGM2215",
-      "player": "Josh Downs",
+      "owner": "Doakes22",
+      "player": "Justin Jefferson",
       "position": "WR",
-      "actual": 16.6,
-      "projected": 7.24726489,
-      "line": "Josh Downs crushed his projection: 16.6 actual vs 7.2 projected, playing for RGM2215."
+      "actual": 40.9,
+      "projected": 18.33780931,
+      "line": "Justin Jefferson crushed his projection: 40.9 actual vs 18.3 projected, playing for Doakes22."
+    },
+    {
+      "type": "under",
+      "owner": "ESPNfan83795608",
+      "player": "Jayden Daniels",
+      "position": "QB",
+      "actual": 0.4,
+      "projected": 21.63491546,
+      "line": "Jayden Daniels bombed his projection: 0.4 actual vs 21.6 projected, playing for ESPNfan83795608."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Caleb Williams",
+      "position": "QB",
+      "actual": 21.16,
+      "projected": 14.3553939,
+      "line": "ESPNfan83795608 benched Caleb Williams, who scored 21.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Bryce Young",
+      "position": "QB",
+      "actual": 20.2,
+      "projected": 14.64909583,
+      "line": "SteelerFan9828 benched Bryce Young, who scored 20.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "actual": 20.0,
+      "projected": 10.47163401,
+      "line": "ESPNfan83795608 benched Khalil Shakir, who scored 20.0 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "82Cole47",
+      "player": "Rome Odunze",
+      "position": "WR",
+      "actual": 29.9,
+      "projected": 11.27024824,
+      "line": "Rome Odunze crushed his projection: 29.9 actual vs 11.3 projected, playing for 82Cole47."
+    },
+    {
+      "type": "over",
+      "owner": "SteelerFan9828",
+      "player": "Carnell Tate",
+      "position": "WR",
+      "actual": 30.7,
+      "projected": 12.78149082,
+      "line": "Carnell Tate crushed his projection: 30.7 actual vs 12.8 projected, playing for SteelerFan9828."
+    },
+    {
+      "type": "benched",
+      "owner": "Eric Brotmann",
+      "player": "KC Concepcion",
+      "position": "WR",
+      "actual": 17.4,
+      "projected": 9.24159521,
+      "line": "Eric Brotmann benched KC Concepcion, who scored 17.4 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "kconley5",
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "actual": 17.2,
+      "projected": 10.72352333,
+      "line": "kconley5 benched Ladd McConkey, who scored 17.2 anyway."
     }
   ]
 }

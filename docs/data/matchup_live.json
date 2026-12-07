@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:55:39.703473+00:00",
+  "generatedAt": "2026-12-07T21:40:49.128858+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 119.0,
         "projectedFinal": 119.0,
-        "winProbability": 0.08,
+        "winProbability": 0.07,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Ladd McConkey",
@@ -32,9 +32,9 @@
         }
       },
       "away": {
-        "score": 108.8,
-        "projectedFinal": 143.1,
-        "winProbability": 0.92,
+        "score": 109.8,
+        "projectedFinal": 144.1,
+        "winProbability": 0.93,
         "yetToPlay": [
           "George Pickens",
           "Brandon Aubrey",
@@ -61,7 +61,7 @@
         }
       },
       "familyName": null,
-      "analysis": "kconley5 leads Doakes22 by 10.2."
+      "analysis": "kconley5 leads Doakes22 by 9.2."
     },
     {
       "homeOwner": "SteelerFan9828",

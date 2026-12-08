@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:46:02.622333+00:00",
+  "generatedAt": "2026-12-08T20:13:36.749198+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 0.0,
-        "projectedFinal": 94.4,
-        "winProbability": 0.41,
+        "projectedFinal": 114.0,
+        "winProbability": 0.49,
         "yetToPlay": [
           "Justin Jefferson",
-          "George Pickens",
+          "Saquon Barkley",
+          "Brock Bowers",
+          "Luther Burden III",
           "Christian Watson",
           "Brandon Aubrey",
-          "Ollie Gordon II",
           "Jonah Coleman",
           "Bills D/ST",
-          "Kirk Cousins",
-          "AJ Barner"
+          "Kirk Cousins"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -27,13 +27,13 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 110.2,
-        "winProbability": 0.59,
+        "projectedFinal": 115.1,
+        "winProbability": 0.51,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
-          "Rashee Rice",
-          "DJ Moore",
+          "Garrett Wilson",
+          "Parker Washington",
           "Josh Jacobs",
           "Brock Purdy",
           "49ers D/ST",
@@ -52,8 +52,8 @@
       "awayOwner": "kconley5",
       "home": {
         "score": 0.0,
-        "projectedFinal": 96.3,
-        "winProbability": 0.47,
+        "projectedFinal": 96.5,
+        "winProbability": 0.37,
         "yetToPlay": [
           "Christian McCaffrey",
           "Malik Nabers",
@@ -71,18 +71,18 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 100.4,
-        "winProbability": 0.53,
+        "projectedFinal": 121.1,
+        "winProbability": 0.63,
         "yetToPlay": [
           "Bijan Robinson",
+          "Derrick Henry",
           "Nico Collins",
+          "Tee Higgins",
           "Harold Fannin Jr.",
-          "Jakobi Meyers",
+          "RJ Harvey",
           "Jared Goff",
           "Broncos D/ST",
-          "Jake Bates",
-          "Aaron Jones Sr.",
-          "Tyler Allgeier"
+          "Jake Bates"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -96,15 +96,15 @@
       "awayOwner": "SteelerFan9828",
       "home": {
         "score": 0.0,
-        "projectedFinal": 129.0,
-        "winProbability": 0.52,
+        "projectedFinal": 129.8,
+        "winProbability": 0.51,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
-          "Chris Olave",
+          "Omarion Hampton",
           "Bucky Irving",
-          "Jayden Daniels",
           "Mike Evans",
           "Will Reichard",
+          "Caleb Williams",
           "Blake Corum",
           "Chig Okonkwo",
           "Eagles D/ST"
@@ -115,18 +115,18 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 125.3,
-        "winProbability": 0.48,
+        "projectedFinal": 127.2,
+        "winProbability": 0.49,
         "yetToPlay": [
           "Amon-Ra St. Brown",
-          "Emeka Egbuka",
+          "Breece Hall",
           "Carnell Tate",
           "Joe Burrow",
           "George Kittle",
           "Steelers D/ST",
           "Chris Boswell",
-          "Chuba Hubbard",
-          "Dylan Sampson"
+          "DK Metcalf",
+          "Chuba Hubbard"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -140,7 +140,7 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 0.0,
-        "projectedFinal": 110.5,
+        "projectedFinal": 113.9,
         "winProbability": 0.42,
         "yetToPlay": [
           "Ashton Jeanty",
@@ -159,15 +159,15 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 126.6,
+        "projectedFinal": 130.6,
         "winProbability": 0.58,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Kenneth Walker III",
           "Drake London",
           "D'Andre Swift",
+          "Zay Flowers",
           "Sam LaPorta",
-          "Kyle Monangai",
           "Cam Little",
           "Vikings D/ST",
           "Cam Ward"
@@ -184,7 +184,7 @@
       "awayOwner": "82Cole47",
       "home": {
         "score": 0.0,
-        "projectedFinal": 106.7,
+        "projectedFinal": 107.0,
         "winProbability": 0.41,
         "yetToPlay": [
           "CeeDee Lamb",

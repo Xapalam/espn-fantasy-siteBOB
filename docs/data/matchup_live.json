@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:13:36.749198+00:00",
+  "generatedAt": "2026-12-09T18:10:42.229174+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 114.0,
-        "winProbability": 0.49,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Justin Jefferson",
           "Saquon Barkley",
@@ -27,8 +27,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 115.1,
-        "winProbability": 0.51,
+        "projectedFinal": 117.6,
+        "winProbability": 0.52,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
@@ -36,9 +36,9 @@
           "Parker Washington",
           "Josh Jacobs",
           "Brock Purdy",
-          "49ers D/ST",
           "Hunter Henry",
-          "Cairo Santos"
+          "Cairo Santos",
+          "Bears D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -71,7 +71,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 121.1,
+        "projectedFinal": 121.2,
         "winProbability": 0.63,
         "yetToPlay": [
           "Bijan Robinson",
@@ -184,18 +184,18 @@
       "awayOwner": "82Cole47",
       "home": {
         "score": 0.0,
-        "projectedFinal": 107.0,
-        "winProbability": 0.41,
+        "projectedFinal": 126.9,
+        "winProbability": 0.48,
         "yetToPlay": [
-          "CeeDee Lamb",
+          "Jonathan Taylor",
           "DeVonta Smith",
-          "Kyren Williams",
           "Isaiah Likely",
           "Rhamondre Stevenson",
           "Matthew Golden",
+          "KC Concepcion",
           "C.J. Stroud",
           "Drew Stevens",
-          "Packers D/ST"
+          "Browns D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -203,18 +203,18 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 123.8,
-        "winProbability": 0.59,
+        "projectedFinal": 131.5,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Jahmyr Gibbs",
-          "Trey McBride",
           "Josh Allen",
           "Quinshon Judkins",
           "Rome Odunze",
           "Tony Pollard",
           "Ka'imi Fairbairn",
           "Seahawks D/ST",
-          "Deebo Samuel Sr."
+          "Deebo Samuel Sr.",
+          "Cade Otton"
         ],
         "worstMistake": null,
         "bestStarter": null,

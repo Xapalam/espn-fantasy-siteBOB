@@ -1,61 +1,34 @@
 {
-  "generatedAt": "2026-12-11T01:23:52.924691+00:00",
+  "generatedAt": "2026-12-11T21:10:43.177500+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
     {
       "type": "under",
       "owner": "Doakes22",
-      "player": "Justin Jefferson",
-      "position": "WR",
-      "actual": 2.5,
-      "projected": 19.79272606,
-      "line": "Justin Jefferson bombed his projection: 2.5 actual vs 19.8 projected, playing for Doakes22."
+      "player": "Kirk Cousins",
+      "position": "QB",
+      "actual": 4.54,
+      "projected": 15.88418748,
+      "line": "Kirk Cousins bombed his projection: 4.5 actual vs 15.9 projected, playing for Doakes22."
     },
     {
       "type": "under",
       "owner": "Eric Brotmann",
       "player": "Rhamondre Stevenson",
       "position": "RB",
-      "actual": 0.0,
-      "projected": 16.49089102,
-      "line": "Rhamondre Stevenson bombed his projection: 0.0 actual vs 16.5 projected, playing for Eric Brotmann."
+      "actual": 7.5,
+      "projected": 16.5041288,
+      "line": "Rhamondre Stevenson bombed his projection: 7.5 actual vs 16.5 projected, playing for Eric Brotmann."
     },
     {
-      "type": "under",
-      "owner": "Doakes22",
-      "player": "Kirk Cousins",
-      "position": "QB",
-      "actual": 2.2,
-      "projected": 15.88418748,
-      "line": "Kirk Cousins bombed his projection: 2.2 actual vs 15.9 projected, playing for Doakes22."
-    },
-    {
-      "type": "under",
-      "owner": "RGM2215",
-      "player": "T.J. Hockenson",
-      "position": "TE",
-      "actual": 1.5,
-      "projected": 11.56925012,
-      "line": "T.J. Hockenson bombed his projection: 1.5 actual vs 11.6 projected, playing for RGM2215."
-    },
-    {
-      "type": "under",
-      "owner": "ESPNfan83795608",
-      "player": "Will Reichard",
-      "position": "K",
-      "actual": 0.0,
-      "projected": 10.03893666,
-      "line": "Will Reichard bombed his projection: 0.0 actual vs 10.0 projected, playing for ESPNfan83795608."
-    },
-    {
-      "type": "under",
-      "owner": "ESPNFAN6437471416",
-      "player": "Hunter Henry",
-      "position": "TE",
-      "actual": 0.0,
-      "projected": 7.05823344,
-      "line": "Hunter Henry bombed his projection: 0.0 actual vs 7.1 projected, playing for ESPNFAN6437471416."
+      "type": "over",
+      "owner": "espnfan7338848211",
+      "player": "Vikings D/ST",
+      "position": "D/ST",
+      "actual": 13.0,
+      "projected": 7.48779055,
+      "line": "Vikings D/ST crushed his projection: 13.0 actual vs 7.5 projected, playing for espnfan7338848211."
     }
   ]
 }

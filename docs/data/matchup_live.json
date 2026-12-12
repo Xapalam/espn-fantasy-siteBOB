@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:22:08.165904+00:00",
+  "generatedAt": "2026-12-12T19:55:31.022577+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 19.8,
         "projectedFinal": 109.2,
-        "winProbability": 0.45,
+        "winProbability": 0.46,
         "yetToPlay": [
           "Saquon Barkley",
           "Brock Bowers",
@@ -35,13 +35,13 @@
       },
       "away": {
         "score": 7.3,
-        "projectedFinal": 118.0,
-        "winProbability": 0.55,
+        "projectedFinal": 115.5,
+        "winProbability": 0.54,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
           "Garrett Wilson",
-          "Parker Washington",
+          "DJ Moore",
           "Josh Jacobs",
           "Brock Purdy",
           "Cairo Santos",
@@ -150,7 +150,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 127.2,
+        "projectedFinal": 127.3,
         "winProbability": 0.5,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -175,7 +175,7 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 0.0,
-        "projectedFinal": 113.9,
+        "projectedFinal": 113.8,
         "winProbability": 0.39,
         "yetToPlay": [
           "Ashton Jeanty",
@@ -194,7 +194,7 @@
       },
       "away": {
         "score": 13.0,
-        "projectedFinal": 136.1,
+        "projectedFinal": 136.0,
         "winProbability": 0.61,
         "yetToPlay": [
           "Ja'Marr Chase",
@@ -228,7 +228,7 @@
       "awayOwner": "82Cole47",
       "home": {
         "score": 7.5,
-        "projectedFinal": 118.3,
+        "projectedFinal": 118.4,
         "winProbability": 0.46,
         "yetToPlay": [
           "Jonathan Taylor",

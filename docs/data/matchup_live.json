@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:55:31.022577+00:00",
+  "generatedAt": "2026-12-12T23:55:53.711538+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -150,7 +150,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 127.3,
+        "projectedFinal": 127.2,
         "winProbability": 0.5,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -228,7 +228,7 @@
       "awayOwner": "82Cole47",
       "home": {
         "score": 7.5,
-        "projectedFinal": 118.4,
+        "projectedFinal": 118.3,
         "winProbability": 0.46,
         "yetToPlay": [
           "Jonathan Taylor",

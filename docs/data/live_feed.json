@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-13T19:20:55.528363+00:00",
+  "generatedAt": "2026-12-13T23:40:00.222385+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
     {
-      "type": "under",
-      "owner": "espn88256878",
-      "player": "Patrick Mahomes",
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Bryce Young",
       "position": "QB",
-      "actual": -0.92,
-      "projected": 17.30757108,
-      "line": "Patrick Mahomes bombed his projection: -0.9 actual vs 17.3 projected, playing for espn88256878."
+      "actual": 28.18,
+      "projected": 17.68161992,
+      "line": "SteelerFan9828 benched Bryce Young, who scored 28.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Chris Olave",
+      "position": "WR",
+      "actual": 27.6,
+      "projected": 13.99328374,
+      "line": "ESPNfan83795608 benched Chris Olave, who scored 27.6 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "kconley5",
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "actual": 18.0,
+      "projected": 11.94213276,
+      "line": "kconley5 benched Ladd McConkey, who scored 18.0 anyway."
     },
     {
       "type": "under",
@@ -22,76 +40,58 @@
       "line": "DeVonta Smith bombed his projection: 0.0 actual vs 17.9 projected, playing for Eric Brotmann."
     },
     {
-      "type": "under",
-      "owner": "espnfan7338848211",
-      "player": "Kenneth Walker III",
-      "position": "RB",
-      "actual": 5.8,
-      "projected": 21.98459242,
-      "line": "Kenneth Walker III bombed his projection: 5.8 actual vs 22.0 projected, playing for espnfan7338848211."
+      "type": "benched",
+      "owner": "espn88256878",
+      "player": "Pat Bryant",
+      "position": "WR",
+      "actual": 17.9,
+      "projected": 9.80203268,
+      "line": "espn88256878 benched Pat Bryant, who scored 17.9 anyway."
     },
     {
       "type": "benched",
-      "owner": "SteelerFan9828",
-      "player": "Bryce Young",
-      "position": "QB",
-      "actual": 14.6,
-      "projected": 17.68161468,
-      "line": "SteelerFan9828 benched Bryce Young, who scored 14.6 anyway."
+      "owner": "espn88256878",
+      "player": "Jalen Coker",
+      "position": "WR",
+      "actual": 17.0,
+      "projected": 11.17150486,
+      "line": "espn88256878 benched Jalen Coker, who scored 17.0 anyway."
     },
     {
-      "type": "under",
-      "owner": "kconley5",
-      "player": "Bijan Robinson",
+      "type": "over",
+      "owner": "SteelerFan9828",
+      "player": "Chuba Hubbard",
       "position": "RB",
-      "actual": 3.4,
-      "projected": 17.98808325,
-      "line": "Bijan Robinson bombed his projection: 3.4 actual vs 18.0 projected, playing for kconley5."
+      "actual": 39.5,
+      "projected": 22.5739108,
+      "line": "Chuba Hubbard crushed his projection: 39.5 actual vs 22.6 projected, playing for SteelerFan9828."
+    },
+    {
+      "type": "over",
+      "owner": "RGM2215",
+      "player": "Jameson Williams",
+      "position": "WR",
+      "actual": 31.5,
+      "projected": 14.57792936,
+      "line": "Jameson Williams crushed his projection: 31.5 actual vs 14.6 projected, playing for RGM2215."
     },
     {
       "type": "benched",
       "owner": "SteelerFan9828",
       "player": "Dylan Sampson",
       "position": "RB",
-      "actual": 14.2,
+      "actual": 16.1,
       "projected": 13.35955786,
-      "line": "SteelerFan9828 benched Dylan Sampson, who scored 14.2 anyway."
+      "line": "SteelerFan9828 benched Dylan Sampson, who scored 16.1 anyway."
     },
     {
-      "type": "under",
+      "type": "benched",
       "owner": "ESPNfan83795608",
-      "player": "Bucky Irving",
-      "position": "RB",
-      "actual": 7.0,
-      "projected": 20.27916696,
-      "line": "Bucky Irving bombed his projection: 7.0 actual vs 20.3 projected, playing for ESPNfan83795608."
-    },
-    {
-      "type": "under",
-      "owner": "Doakes22",
-      "player": "Jonah Coleman",
-      "position": "RB",
-      "actual": 3.3,
-      "projected": 16.53557429,
-      "line": "Jonah Coleman bombed his projection: 3.3 actual vs 16.5 projected, playing for Doakes22."
-    },
-    {
-      "type": "under",
-      "owner": "82Cole47",
-      "player": "Tony Pollard",
-      "position": "RB",
-      "actual": 4.3,
-      "projected": 16.98762536,
-      "line": "Tony Pollard bombed his projection: 4.3 actual vs 17.0 projected, playing for 82Cole47."
-    },
-    {
-      "type": "under",
-      "owner": "Doakes22",
-      "player": "Sione Vaki",
-      "position": "RB",
-      "actual": 4.3,
-      "projected": 16.78111506,
-      "line": "Sione Vaki bombed his projection: 4.3 actual vs 16.8 projected, playing for Doakes22."
+      "player": "Jayden Daniels",
+      "position": "QB",
+      "actual": 14.66,
+      "projected": 17.78896925,
+      "line": "ESPNfan83795608 benched Jayden Daniels, who scored 14.7 anyway."
     }
   ]
 }

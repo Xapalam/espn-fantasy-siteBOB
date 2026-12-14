@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-13T23:40:00.222385+00:00",
+  "generatedAt": "2026-12-14T21:21:00.022295+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
+    {
+      "type": "benched",
+      "owner": "espn88256878",
+      "player": "Jordan Love",
+      "position": "QB",
+      "actual": 29.28,
+      "projected": 15.74923618,
+      "line": "espn88256878 benched Jordan Love, who scored 29.3 anyway."
+    },
     {
       "type": "benched",
       "owner": "SteelerFan9828",
@@ -20,6 +29,24 @@
       "actual": 27.6,
       "projected": 13.99328374,
       "line": "ESPNfan83795608 benched Chris Olave, who scored 27.6 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "ESPNfan83795608",
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "actual": 42.1,
+      "projected": 19.8128522,
+      "line": "Jaxon Smith-Njigba crushed his projection: 42.1 actual vs 19.8 projected, playing for ESPNfan83795608."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "actual": 21.3,
+      "projected": 10.24270786,
+      "line": "ESPNfan83795608 benched Khalil Shakir, who scored 21.3 anyway."
     },
     {
       "type": "benched",
@@ -65,33 +92,6 @@
       "actual": 39.5,
       "projected": 22.5739108,
       "line": "Chuba Hubbard crushed his projection: 39.5 actual vs 22.6 projected, playing for SteelerFan9828."
-    },
-    {
-      "type": "over",
-      "owner": "RGM2215",
-      "player": "Jameson Williams",
-      "position": "WR",
-      "actual": 31.5,
-      "projected": 14.57792936,
-      "line": "Jameson Williams crushed his projection: 31.5 actual vs 14.6 projected, playing for RGM2215."
-    },
-    {
-      "type": "benched",
-      "owner": "SteelerFan9828",
-      "player": "Dylan Sampson",
-      "position": "RB",
-      "actual": 16.1,
-      "projected": 13.35955786,
-      "line": "SteelerFan9828 benched Dylan Sampson, who scored 16.1 anyway."
-    },
-    {
-      "type": "benched",
-      "owner": "ESPNfan83795608",
-      "player": "Jayden Daniels",
-      "position": "QB",
-      "actual": 14.66,
-      "projected": 17.78896925,
-      "line": "ESPNfan83795608 benched Jayden Daniels, who scored 14.7 anyway."
     }
   ]
 }

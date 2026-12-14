@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:40:02.064741+00:00",
+  "generatedAt": "2026-12-14T21:21:01.881260+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -7,12 +7,10 @@
       "homeOwner": "Doakes22",
       "awayOwner": "ESPNFAN6437471416",
       "home": {
-        "score": 81.7,
-        "projectedFinal": 97.9,
-        "winProbability": 0.2,
-        "yetToPlay": [
-          "Christian Watson"
-        ],
+        "score": 95.5,
+        "projectedFinal": 95.5,
+        "winProbability": 0.0,
+        "yetToPlay": [],
         "worstMistake": null,
         "bestStarter": {
           "name": "Jason Sanders",
@@ -28,20 +26,16 @@
         }
       },
       "away": {
-        "score": 69.7,
-        "projectedFinal": 119.2,
-        "winProbability": 0.8,
-        "yetToPlay": [
-          "James Cook III",
-          "DJ Moore",
-          "Josh Jacobs"
-        ],
+        "score": 135.2,
+        "projectedFinal": 135.2,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": null,
         "bestStarter": {
-          "name": "Chase Brown",
-          "actual": 21.0,
-          "projected": 12.4,
-          "delta": 8.6
+          "name": "James Cook III",
+          "actual": 26.7,
+          "projected": 17.5,
+          "delta": 9.2
         },
         "worstStarter": {
           "name": "Bears D/ST",
@@ -51,15 +45,15 @@
         }
       },
       "familyName": null,
-      "analysis": "Doakes22 leads ESPNFAN6437471416 by 12.0."
+      "analysis": "ESPNFAN6437471416 leads Doakes22 by 39.7."
     },
     {
       "homeOwner": "RGM2215",
       "awayOwner": "kconley5",
       "home": {
-        "score": 107.3,
-        "projectedFinal": 115.9,
-        "winProbability": 0.56,
+        "score": 114.3,
+        "projectedFinal": 114.3,
+        "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Makai Lemon",
@@ -84,7 +78,7 @@
       "away": {
         "score": 115.3,
         "projectedFinal": 115.3,
-        "winProbability": 0.44,
+        "winProbability": 1.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Ladd McConkey",
@@ -107,14 +101,14 @@
         }
       },
       "familyName": null,
-      "analysis": "kconley5 leads RGM2215 by 8.0."
+      "analysis": "kconley5 leads RGM2215 by 1.0."
     },
     {
       "homeOwner": "ESPNfan83795608",
       "awayOwner": "SteelerFan9828",
       "home": {
-        "score": 87.2,
-        "projectedFinal": 100.8,
+        "score": 109.8,
+        "projectedFinal": 109.8,
         "winProbability": 0.01,
         "yetToPlay": [],
         "worstMistake": {
@@ -126,9 +120,9 @@
         },
         "bestStarter": {
           "name": "Jaxon Smith-Njigba",
-          "actual": 26.2,
+          "actual": 42.1,
           "projected": 19.8,
-          "delta": 6.4
+          "delta": 22.3
         },
         "worstStarter": {
           "name": "Mike Evans",
@@ -139,7 +133,7 @@
       },
       "away": {
         "score": 122.2,
-        "projectedFinal": 149.7,
+        "projectedFinal": 146.8,
         "winProbability": 0.99,
         "yetToPlay": [
           "Steelers D/ST",
@@ -167,24 +161,22 @@
         }
       },
       "familyName": null,
-      "analysis": "SteelerFan9828 leads ESPNfan83795608 by 35.0."
+      "analysis": "SteelerFan9828 leads ESPNfan83795608 by 12.4."
     },
     {
       "homeOwner": "espn88256878",
       "awayOwner": "espnfan7338848211",
       "home": {
-        "score": 115.8,
-        "projectedFinal": 132.2,
-        "winProbability": 0.27,
-        "yetToPlay": [
-          "Tyler Bass"
-        ],
+        "score": 120.6,
+        "projectedFinal": 120.6,
+        "winProbability": 0.01,
+        "yetToPlay": [],
         "worstMistake": {
-          "benched": "Pat Bryant",
-          "benchedPoints": 17.9,
-          "started": "Stefon Diggs",
-          "startedPoints": 8.8,
-          "margin": 9.1
+          "benched": "Jordan Love",
+          "benchedPoints": 29.3,
+          "started": "Patrick Mahomes",
+          "startedPoints": 13.9,
+          "margin": 15.4
         },
         "bestStarter": {
           "name": "Travis Kelce",
@@ -193,16 +185,16 @@
           "delta": 12.1
         },
         "worstStarter": {
-          "name": "Ashton Jeanty",
-          "actual": 11.7,
-          "projected": 16.5,
-          "delta": -4.8
+          "name": "Tyler Bass",
+          "actual": 4.0,
+          "projected": 10.1,
+          "delta": -6.1
         }
       },
       "away": {
         "score": 127.4,
         "projectedFinal": 137.8,
-        "winProbability": 0.73,
+        "winProbability": 0.99,
         "yetToPlay": [
           "Cam Little"
         ],
@@ -221,18 +213,16 @@
         }
       },
       "familyName": null,
-      "analysis": "espnfan7338848211 leads espn88256878 by 11.6."
+      "analysis": "espnfan7338848211 leads espn88256878 by 6.8."
     },
     {
       "homeOwner": "Eric Brotmann",
       "awayOwner": "82Cole47",
       "home": {
-        "score": 93.4,
-        "projectedFinal": 113.0,
-        "winProbability": 0.02,
-        "yetToPlay": [
-          "Matthew Golden"
-        ],
+        "score": 124.2,
+        "projectedFinal": 124.2,
+        "winProbability": 0.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Tank Dell",
           "benchedPoints": 6.0,
@@ -241,10 +231,10 @@
           "margin": 6.0
         },
         "bestStarter": {
-          "name": "Jonathan Taylor",
-          "actual": 23.5,
-          "projected": 17.1,
-          "delta": 6.4
+          "name": "Matthew Golden",
+          "actual": 25.4,
+          "projected": 16.7,
+          "delta": 8.7
         },
         "worstStarter": {
           "name": "DeVonta Smith",
@@ -254,18 +244,16 @@
         }
       },
       "away": {
-        "score": 119.6,
-        "projectedFinal": 140.5,
-        "winProbability": 0.98,
-        "yetToPlay": [
-          "Josh Allen"
-        ],
+        "score": 161.3,
+        "projectedFinal": 161.3,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": null,
         "bestStarter": {
-          "name": "Cade Otton",
-          "actual": 21.5,
-          "projected": 7.6,
-          "delta": 13.9
+          "name": "Josh Allen",
+          "actual": 35.1,
+          "projected": 19.3,
+          "delta": 15.9
         },
         "worstStarter": {
           "name": "Rome Odunze",
@@ -275,7 +263,7 @@
         }
       },
       "familyName": null,
-      "analysis": "82Cole47 leads Eric Brotmann by 26.2."
+      "analysis": "82Cole47 leads Eric Brotmann by 37.1."
     }
   ],
   "recentLines": [

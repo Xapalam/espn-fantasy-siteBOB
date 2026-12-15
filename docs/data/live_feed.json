@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:21:00.022295+00:00",
+  "generatedAt": "2026-12-15T04:53:06.403871+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
@@ -29,6 +29,15 @@
       "actual": 27.6,
       "projected": 13.99328374,
       "line": "ESPNfan83795608 benched Chris Olave, who scored 27.6 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "kconley5",
+      "player": "Jakobi Meyers",
+      "position": "WR",
+      "actual": 23.8,
+      "projected": 12.53949343,
+      "line": "kconley5 benched Jakobi Meyers, who scored 23.8 anyway."
     },
     {
       "type": "over",
@@ -83,15 +92,6 @@
       "actual": 17.0,
       "projected": 11.17150486,
       "line": "espn88256878 benched Jalen Coker, who scored 17.0 anyway."
-    },
-    {
-      "type": "over",
-      "owner": "SteelerFan9828",
-      "player": "Chuba Hubbard",
-      "position": "RB",
-      "actual": 39.5,
-      "projected": 22.5739108,
-      "line": "Chuba Hubbard crushed his projection: 39.5 actual vs 22.6 projected, playing for SteelerFan9828."
     }
   ]
 }

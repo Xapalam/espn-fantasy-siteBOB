@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:21:01.881260+00:00",
+  "generatedAt": "2026-12-15T04:53:08.021809+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -81,11 +81,11 @@
         "winProbability": 1.0,
         "yetToPlay": [],
         "worstMistake": {
-          "benched": "Ladd McConkey",
-          "benchedPoints": 18.0,
+          "benched": "Jakobi Meyers",
+          "benchedPoints": 23.8,
           "started": "Tee Higgins",
           "startedPoints": 7.6,
-          "margin": 10.4
+          "margin": 16.2
         },
         "bestStarter": {
           "name": "Harold Fannin Jr.",
@@ -109,7 +109,7 @@
       "home": {
         "score": 109.8,
         "projectedFinal": 109.8,
-        "winProbability": 0.01,
+        "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Chris Olave",
@@ -132,14 +132,10 @@
         }
       },
       "away": {
-        "score": 122.2,
-        "projectedFinal": 146.8,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "Steelers D/ST",
-          "Chris Boswell",
-          "DK Metcalf"
-        ],
+        "score": 149.3,
+        "projectedFinal": 149.3,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Bryce Young",
           "benchedPoints": 28.2,
@@ -161,7 +157,7 @@
         }
       },
       "familyName": null,
-      "analysis": "SteelerFan9828 leads ESPNfan83795608 by 12.4."
+      "analysis": "SteelerFan9828 leads ESPNfan83795608 by 39.5."
     },
     {
       "homeOwner": "espn88256878",
@@ -169,7 +165,7 @@
       "home": {
         "score": 120.6,
         "projectedFinal": 120.6,
-        "winProbability": 0.01,
+        "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Jordan Love",
@@ -192,12 +188,10 @@
         }
       },
       "away": {
-        "score": 127.4,
-        "projectedFinal": 137.8,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "Cam Little"
-        ],
+        "score": 136.4,
+        "projectedFinal": 136.4,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": null,
         "bestStarter": {
           "name": "Drake London",
@@ -213,7 +207,7 @@
         }
       },
       "familyName": null,
-      "analysis": "espnfan7338848211 leads espn88256878 by 6.8."
+      "analysis": "espnfan7338848211 leads espn88256878 by 15.8."
     },
     {
       "homeOwner": "Eric Brotmann",
@@ -224,11 +218,11 @@
         "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
-          "benched": "Tank Dell",
-          "benchedPoints": 6.0,
-          "started": "DeVonta Smith",
-          "startedPoints": 0.0,
-          "margin": 6.0
+          "benched": "Bhayshul Tuten",
+          "benchedPoints": 13.9,
+          "started": "Rhamondre Stevenson",
+          "startedPoints": 7.5,
+          "margin": 6.4
         },
         "bestStarter": {
           "name": "Matthew Golden",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:31:27.037896+00:00",
+  "generatedAt": "2026-12-16T18:49:04.485599+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 0.0,
-        "projectedFinal": 115.1,
+        "projectedFinal": 116.3,
         "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
@@ -18,8 +18,8 @@
           "Harold Fannin Jr.",
           "RJ Harvey",
           "Jared Goff",
-          "Broncos D/ST",
-          "Jake Bates"
+          "Jake Bates",
+          "49ers D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,

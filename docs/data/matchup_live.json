@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:36:23.490574+00:00",
+  "generatedAt": "2026-12-16T03:37:51.762317+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -53,7 +53,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 134.9,
-        "winProbability": 0.54,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
@@ -71,11 +71,11 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 127.7,
-        "winProbability": 0.46,
+        "projectedFinal": 131.3,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
-          "Omarion Hampton",
+          "Chris Olave",
           "Bucky Irving",
           "Mike Evans",
           "Will Reichard",
@@ -96,17 +96,17 @@
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 0.0,
-        "projectedFinal": 121.4,
-        "winProbability": 0.5,
+        "projectedFinal": 125.4,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Ashton Jeanty",
+          "Javonte Williams",
           "Tetairoa McMillan",
           "Stefon Diggs",
-          "Patrick Mahomes",
           "Travis Kelce",
           "Zach Charbonnet",
           "Tyler Bass",
-          "Jacory Croskey-Merritt",
+          "Jordan Love",
           "Buccaneers D/ST"
         ],
         "worstMistake": null,
@@ -116,7 +116,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 120.7,
-        "winProbability": 0.5,
+        "winProbability": 0.48,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",

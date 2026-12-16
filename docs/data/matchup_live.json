@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:37:51.762317+00:00",
+  "generatedAt": "2026-12-16T15:31:27.037896+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 115.1,
-        "winProbability": 0.46,
+        "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
@@ -27,11 +27,11 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 123.3,
-        "winProbability": 0.54,
+        "projectedFinal": 129.6,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
-          "DeVonta Smith",
+          "CeeDee Lamb",
           "Isaiah Likely",
           "Rhamondre Stevenson",
           "Matthew Golden",
@@ -53,7 +53,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 134.9,
-        "winProbability": 0.52,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
@@ -71,8 +71,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 131.3,
-        "winProbability": 0.48,
+        "projectedFinal": 114.2,
+        "winProbability": 0.4,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Chris Olave",
@@ -82,7 +82,7 @@
           "Caleb Williams",
           "Blake Corum",
           "Chig Okonkwo",
-          "Panthers D/ST"
+          "Chiefs D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -140,18 +140,18 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 0.0,
-        "projectedFinal": 114.4,
-        "winProbability": 0.5,
+        "projectedFinal": 120.2,
+        "winProbability": 0.53,
         "yetToPlay": [
           "Justin Jefferson",
+          "Saquon Barkley",
           "Brock Bowers",
           "Luther Burden III",
           "Christian Watson",
           "Jonah Coleman",
           "Kirk Cousins",
           "Jason Sanders",
-          "Raiders D/ST",
-          "Sione Vaki"
+          "Raiders D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -160,7 +160,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 113.7,
-        "winProbability": 0.5,
+        "winProbability": 0.47,
         "yetToPlay": [
           "Christian McCaffrey",
           "Malik Nabers",

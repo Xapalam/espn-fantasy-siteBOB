@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:09:05.659172+00:00",
+  "generatedAt": "2026-12-17T14:59:49.285165+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 118.5,
-        "winProbability": 0.44,
+        "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
@@ -27,8 +27,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 131.3,
-        "winProbability": 0.56,
+        "projectedFinal": 132.3,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
           "CeeDee Lamb",

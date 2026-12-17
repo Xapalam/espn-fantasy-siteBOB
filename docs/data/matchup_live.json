@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:49:04.485599+00:00",
+  "generatedAt": "2026-12-17T11:09:05.659172+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 0.0,
-        "projectedFinal": 116.3,
-        "winProbability": 0.43,
+        "projectedFinal": 118.5,
+        "winProbability": 0.44,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
           "Nico Collins",
           "Tee Higgins",
           "Harold Fannin Jr.",
-          "RJ Harvey",
           "Jared Goff",
           "Jake Bates",
-          "49ers D/ST"
+          "49ers D/ST",
+          "Sean Tucker"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -27,13 +27,13 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 129.6,
-        "winProbability": 0.57,
+        "projectedFinal": 131.3,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Jonathan Taylor",
           "CeeDee Lamb",
+          "Bhayshul Tuten",
           "Isaiah Likely",
-          "Rhamondre Stevenson",
           "Matthew Golden",
           "KC Concepcion",
           "C.J. Stroud",
@@ -53,7 +53,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 134.9,
-        "winProbability": 0.6,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
@@ -71,13 +71,13 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 114.2,
-        "winProbability": 0.4,
+        "projectedFinal": 129.7,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Chris Olave",
-          "Bucky Irving",
           "Mike Evans",
+          "Jaylen Warren",
           "Will Reichard",
           "Caleb Williams",
           "Blake Corum",

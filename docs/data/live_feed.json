@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-16T00:36:21.650164+00:00",
+  "generatedAt": "2026-12-18T10:42:18.014336+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
-  "events": []
+  "events": [
+    {
+      "type": "under",
+      "owner": "RGM2215",
+      "player": "Cameron Dicker",
+      "position": "K",
+      "actual": 0.0,
+      "projected": 8.55258525,
+      "line": "Cameron Dicker bombed his projection: 0.0 actual vs 8.6 projected, playing for RGM2215."
+    },
+    {
+      "type": "over",
+      "owner": "RGM2215",
+      "player": "Christian McCaffrey",
+      "position": "RB",
+      "actual": 28.2,
+      "projected": 21.42965222,
+      "line": "Christian McCaffrey crushed his projection: 28.2 actual vs 21.4 projected, playing for RGM2215."
+    }
+  ]
 }

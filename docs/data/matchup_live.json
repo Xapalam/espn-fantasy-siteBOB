@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:59:49.285165+00:00",
+  "generatedAt": "2026-12-18T10:42:19.562382+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -7,8 +7,8 @@
       "homeOwner": "kconley5",
       "awayOwner": "Eric Brotmann",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 118.5,
+        "score": 8.0,
+        "projectedFinal": 119.1,
         "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
@@ -18,16 +18,25 @@
           "Harold Fannin Jr.",
           "Jared Goff",
           "Jake Bates",
-          "49ers D/ST",
           "Sean Tucker"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "49ers D/ST",
+          "actual": 8.0,
+          "projected": 8.9,
+          "delta": -0.9
+        },
+        "worstStarter": {
+          "name": "49ers D/ST",
+          "actual": 8.0,
+          "projected": 8.9,
+          "delta": -0.9
+        }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 132.3,
+        "projectedFinal": 133.4,
         "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -45,38 +54,46 @@
         "worstStarter": null
       },
       "familyName": null,
-      "analysis": "kconley5 leads Eric Brotmann by 0.0."
+      "analysis": "kconley5 leads Eric Brotmann by 8.0."
     },
     {
       "homeOwner": "SteelerFan9828",
       "awayOwner": "ESPNfan83795608",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 134.9,
+        "score": 13.8,
+        "projectedFinal": 134.6,
         "winProbability": 0.52,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
           "Carnell Tate",
           "Joe Burrow",
-          "George Kittle",
           "Steelers D/ST",
           "Chris Boswell",
           "DK Metcalf",
           "Chuba Hubbard"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "George Kittle",
+          "actual": 13.8,
+          "projected": 14.1,
+          "delta": -0.3
+        },
+        "worstStarter": {
+          "name": "George Kittle",
+          "actual": 13.8,
+          "projected": 14.1,
+          "delta": -0.3
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 129.7,
+        "score": 15.6,
+        "projectedFinal": 130.9,
         "winProbability": 0.48,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Chris Olave",
-          "Mike Evans",
           "Jaylen Warren",
           "Will Reichard",
           "Caleb Williams",
@@ -85,19 +102,29 @@
           "Chiefs D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Mike Evans",
+          "actual": 15.6,
+          "projected": 14.4,
+          "delta": 1.2
+        },
+        "worstStarter": {
+          "name": "Mike Evans",
+          "actual": 15.6,
+          "projected": 14.4,
+          "delta": 1.2
+        }
       },
       "familyName": null,
-      "analysis": "SteelerFan9828 leads ESPNfan83795608 by 0.0."
+      "analysis": "ESPNfan83795608 leads SteelerFan9828 by 1.8."
     },
     {
       "homeOwner": "espn88256878",
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 0.0,
-        "projectedFinal": 125.4,
-        "winProbability": 0.52,
+        "projectedFinal": 125.5,
+        "winProbability": 0.53,
         "yetToPlay": [
           "Ashton Jeanty",
           "Javonte Williams",
@@ -114,26 +141,35 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 120.7,
-        "winProbability": 0.48,
+        "score": 22.6,
+        "projectedFinal": 120.3,
+        "winProbability": 0.47,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
           "Garrett Wilson",
           "DJ Moore",
           "Josh Jacobs",
-          "Brock Purdy",
           "Hunter Henry",
           "Cairo Santos",
           "Bears D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Brock Purdy",
+          "actual": 22.6,
+          "projected": 23.0,
+          "delta": -0.4
+        },
+        "worstStarter": {
+          "name": "Brock Purdy",
+          "actual": 22.6,
+          "projected": 23.0,
+          "delta": -0.4
+        }
       },
       "familyName": null,
-      "analysis": "espn88256878 leads ESPNFAN6437471416 by 0.0."
+      "analysis": "ESPNFAN6437471416 leads espn88256878 by 22.6."
     },
     {
       "homeOwner": "Doakes22",
@@ -141,7 +177,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 120.2,
-        "winProbability": 0.53,
+        "winProbability": 0.55,
         "yetToPlay": [
           "Justin Jefferson",
           "Saquon Barkley",
@@ -158,26 +194,34 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 113.7,
-        "winProbability": 0.47,
+        "score": 28.2,
+        "projectedFinal": 111.9,
+        "winProbability": 0.45,
         "yetToPlay": [
-          "Christian McCaffrey",
           "Malik Nabers",
           "Travis Etienne Jr.",
           "Jameson Williams",
           "Josh Downs",
           "T.J. Hockenson",
           "Texans D/ST",
-          "Cameron Dicker",
           "Bo Nix"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Christian McCaffrey",
+          "actual": 28.2,
+          "projected": 21.4,
+          "delta": 6.8
+        },
+        "worstStarter": {
+          "name": "Cameron Dicker",
+          "actual": 0.0,
+          "projected": 8.6,
+          "delta": -8.6
+        }
       },
       "familyName": null,
-      "analysis": "Doakes22 leads RGM2215 by 0.0."
+      "analysis": "RGM2215 leads Doakes22 by 28.2."
     }
   ],
   "recentLines": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:51:38.120335+00:00",
+  "generatedAt": "2026-12-19T10:13:50.097860+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 8.0,
-        "projectedFinal": 119.1,
+        "projectedFinal": 119.0,
         "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
@@ -36,7 +36,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 133.4,
+        "projectedFinal": 132.9,
         "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -89,7 +89,7 @@
       },
       "away": {
         "score": 15.6,
-        "projectedFinal": 130.9,
+        "projectedFinal": 131.0,
         "winProbability": 0.48,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
@@ -177,7 +177,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 120.2,
-        "winProbability": 0.55,
+        "winProbability": 0.54,
         "yetToPlay": [
           "Justin Jefferson",
           "Saquon Barkley",
@@ -195,8 +195,8 @@
       },
       "away": {
         "score": 28.2,
-        "projectedFinal": 111.9,
-        "winProbability": 0.45,
+        "projectedFinal": 113.3,
+        "winProbability": 0.46,
         "yetToPlay": [
           "Malik Nabers",
           "Travis Etienne Jr.",

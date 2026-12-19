@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:13:50.097860+00:00",
+  "generatedAt": "2026-12-19T13:59:15.151626+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 8.0,
-        "projectedFinal": 119.0,
+        "projectedFinal": 118.9,
         "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
@@ -36,7 +36,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 132.9,
+        "projectedFinal": 132.8,
         "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -61,7 +61,7 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 13.8,
-        "projectedFinal": 134.6,
+        "projectedFinal": 134.7,
         "winProbability": 0.52,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -176,7 +176,7 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 0.0,
-        "projectedFinal": 120.2,
+        "projectedFinal": 120.3,
         "winProbability": 0.54,
         "yetToPlay": [
           "Justin Jefferson",
@@ -195,7 +195,7 @@
       },
       "away": {
         "score": 28.2,
-        "projectedFinal": 113.3,
+        "projectedFinal": 113.2,
         "winProbability": 0.46,
         "yetToPlay": [
           "Malik Nabers",

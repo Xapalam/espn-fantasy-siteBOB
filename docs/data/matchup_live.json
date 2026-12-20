@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:17:52.922714+00:00",
+  "generatedAt": "2026-12-20T14:17:20.193091+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -36,7 +36,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 131.9,
+        "projectedFinal": 131.8,
         "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -127,7 +127,7 @@
       "awayOwner": "ESPNFAN6437471416",
       "home": {
         "score": 16.7,
-        "projectedFinal": 113.0,
+        "projectedFinal": 112.9,
         "winProbability": 0.44,
         "yetToPlay": [
           "Ashton Jeanty",

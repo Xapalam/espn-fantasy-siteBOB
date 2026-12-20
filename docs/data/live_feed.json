@@ -1,8 +1,89 @@
 {
-  "generatedAt": "2026-12-18T10:42:18.014336+00:00",
+  "generatedAt": "2026-12-20T10:17:51.240092+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "events": [
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "actual": 25.0,
+      "projected": 11.51564844,
+      "line": "ESPNfan83795608 benched Khalil Shakir, who scored 25.0 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Eric Brotmann",
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "actual": 19.9,
+      "projected": 14.73234113,
+      "line": "Eric Brotmann benched DeVonta Smith, who scored 19.9 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "ESPNFAN6437471416",
+      "player": "DJ Moore",
+      "position": "WR",
+      "actual": 29.3,
+      "projected": 12.99757457,
+      "line": "DJ Moore crushed his projection: 29.3 actual vs 13.0 projected, playing for ESPNFAN6437471416."
+    },
+    {
+      "type": "over",
+      "owner": "ESPNfan83795608",
+      "player": "Caleb Williams",
+      "position": "QB",
+      "actual": 32.54,
+      "projected": 16.79500353,
+      "line": "Caleb Williams crushed his projection: 32.5 actual vs 16.8 projected, playing for ESPNfan83795608."
+    },
+    {
+      "type": "benched",
+      "owner": "RGM2215",
+      "player": "Jason Myers",
+      "position": "K",
+      "actual": 15.0,
+      "projected": 8.75037749,
+      "line": "RGM2215 benched Jason Myers, who scored 15.0 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "espnfan7338848211",
+      "player": "Kyle Monangai",
+      "position": "RB",
+      "actual": 12.9,
+      "projected": 9.60893244,
+      "line": "espnfan7338848211 benched Kyle Monangai, who scored 12.9 anyway."
+    },
+    {
+      "type": "under",
+      "owner": "espn88256878",
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "actual": 7.7,
+      "projected": 19.7657218,
+      "line": "Zach Charbonnet bombed his projection: 7.7 actual vs 19.8 projected, playing for espn88256878."
+    },
+    {
+      "type": "over",
+      "owner": "82Cole47",
+      "player": "Josh Allen",
+      "position": "QB",
+      "actual": 32.54,
+      "projected": 21.48932475,
+      "line": "Josh Allen crushed his projection: 32.5 actual vs 21.5 projected, playing for 82Cole47."
+    },
+    {
+      "type": "over",
+      "owner": "Doakes22",
+      "player": "Luther Burden III",
+      "position": "WR",
+      "actual": 21.2,
+      "projected": 12.35967397,
+      "line": "Luther Burden III crushed his projection: 21.2 actual vs 12.4 projected, playing for Doakes22."
+    },
     {
       "type": "under",
       "owner": "RGM2215",
@@ -11,15 +92,6 @@
       "actual": 0.0,
       "projected": 8.55258525,
       "line": "Cameron Dicker bombed his projection: 0.0 actual vs 8.6 projected, playing for RGM2215."
-    },
-    {
-      "type": "over",
-      "owner": "RGM2215",
-      "player": "Christian McCaffrey",
-      "position": "RB",
-      "actual": 28.2,
-      "projected": 21.42965222,
-      "line": "Christian McCaffrey crushed his projection: 28.2 actual vs 21.4 projected, playing for RGM2215."
     }
   ]
 }

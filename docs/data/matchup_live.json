@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:59:15.151626+00:00",
+  "generatedAt": "2026-12-20T10:17:52.922714+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 8.0,
-        "projectedFinal": 118.9,
+        "projectedFinal": 118.2,
         "winProbability": 0.43,
         "yetToPlay": [
           "Bijan Robinson",
@@ -36,7 +36,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 132.8,
+        "projectedFinal": 131.9,
         "winProbability": 0.57,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -61,17 +61,17 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 13.8,
-        "projectedFinal": 134.7,
-        "winProbability": 0.52,
+        "projectedFinal": 136.3,
+        "winProbability": 0.46,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
           "Carnell Tate",
           "Joe Burrow",
           "Steelers D/ST",
-          "Chris Boswell",
           "DK Metcalf",
-          "Chuba Hubbard"
+          "Chuba Hubbard",
+          "Spencer Shrader"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -88,101 +88,107 @@
         }
       },
       "away": {
-        "score": 15.6,
-        "projectedFinal": 131.0,
-        "winProbability": 0.48,
+        "score": 65.6,
+        "projectedFinal": 143.1,
+        "winProbability": 0.54,
         "yetToPlay": [
-          "Jaxon Smith-Njigba",
           "Chris Olave",
           "Jaylen Warren",
           "Will Reichard",
-          "Caleb Williams",
           "Blake Corum",
           "Chig Okonkwo",
           "Chiefs D/ST"
         ],
-        "worstMistake": null,
+        "worstMistake": {
+          "benched": "Khalil Shakir",
+          "benchedPoints": 25.0,
+          "started": "Mike Evans",
+          "startedPoints": 15.6,
+          "margin": 9.4
+        },
         "bestStarter": {
-          "name": "Mike Evans",
-          "actual": 15.6,
-          "projected": 14.4,
-          "delta": 1.2
+          "name": "Caleb Williams",
+          "actual": 32.5,
+          "projected": 16.8,
+          "delta": 15.7
         },
         "worstStarter": {
-          "name": "Mike Evans",
-          "actual": 15.6,
-          "projected": 14.4,
-          "delta": 1.2
+          "name": "Jaxon Smith-Njigba",
+          "actual": 17.5,
+          "projected": 21.1,
+          "delta": -3.6
         }
       },
       "familyName": null,
-      "analysis": "ESPNfan83795608 leads SteelerFan9828 by 1.8."
+      "analysis": "ESPNfan83795608 leads SteelerFan9828 by 51.8."
     },
     {
       "homeOwner": "espn88256878",
       "awayOwner": "ESPNFAN6437471416",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 125.5,
-        "winProbability": 0.53,
+        "score": 16.7,
+        "projectedFinal": 113.0,
+        "winProbability": 0.44,
         "yetToPlay": [
           "Ashton Jeanty",
           "Javonte Williams",
           "Tetairoa McMillan",
           "Stefon Diggs",
           "Travis Kelce",
-          "Zach Charbonnet",
-          "Tyler Bass",
           "Jordan Love",
           "Buccaneers D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Tyler Bass",
+          "actual": 9.0,
+          "projected": 9.5,
+          "delta": -0.5
+        },
+        "worstStarter": {
+          "name": "Zach Charbonnet",
+          "actual": 7.7,
+          "projected": 19.8,
+          "delta": -12.1
+        }
       },
       "away": {
-        "score": 22.6,
-        "projectedFinal": 120.3,
-        "winProbability": 0.47,
+        "score": 67.4,
+        "projectedFinal": 120.7,
+        "winProbability": 0.56,
         "yetToPlay": [
-          "James Cook III",
           "Chase Brown",
           "Garrett Wilson",
-          "DJ Moore",
           "Josh Jacobs",
-          "Hunter Henry",
-          "Cairo Santos",
-          "Bears D/ST"
+          "Hunter Henry"
         ],
         "worstMistake": null,
         "bestStarter": {
-          "name": "Brock Purdy",
-          "actual": 22.6,
-          "projected": 23.0,
-          "delta": -0.4
+          "name": "DJ Moore",
+          "actual": 29.3,
+          "projected": 13.0,
+          "delta": 16.3
         },
         "worstStarter": {
-          "name": "Brock Purdy",
-          "actual": 22.6,
-          "projected": 23.0,
-          "delta": -0.4
+          "name": "Cairo Santos",
+          "actual": 3.0,
+          "projected": 9.4,
+          "delta": -6.4
         }
       },
       "familyName": null,
-      "analysis": "ESPNFAN6437471416 leads espn88256878 by 22.6."
+      "analysis": "ESPNFAN6437471416 leads espn88256878 by 50.7."
     },
     {
       "homeOwner": "Doakes22",
       "awayOwner": "RGM2215",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 120.3,
-        "winProbability": 0.54,
+        "score": 28.8,
+        "projectedFinal": 128.4,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Justin Jefferson",
-          "Saquon Barkley",
           "Brock Bowers",
-          "Luther Burden III",
           "Christian Watson",
           "Jonah Coleman",
           "Kirk Cousins",
@@ -190,13 +196,23 @@
           "Raiders D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Luther Burden III",
+          "actual": 21.2,
+          "projected": 12.4,
+          "delta": 8.8
+        },
+        "worstStarter": {
+          "name": "Saquon Barkley",
+          "actual": 7.6,
+          "projected": 8.3,
+          "delta": -0.7
+        }
       },
       "away": {
         "score": 28.2,
         "projectedFinal": 113.2,
-        "winProbability": 0.46,
+        "winProbability": 0.4,
         "yetToPlay": [
           "Malik Nabers",
           "Travis Etienne Jr.",
@@ -206,7 +222,13 @@
           "Texans D/ST",
           "Bo Nix"
         ],
-        "worstMistake": null,
+        "worstMistake": {
+          "benched": "Jason Myers",
+          "benchedPoints": 15.0,
+          "started": "Cameron Dicker",
+          "startedPoints": 0.0,
+          "margin": 15.0
+        },
         "bestStarter": {
           "name": "Christian McCaffrey",
           "actual": 28.2,
@@ -221,7 +243,7 @@
         }
       },
       "familyName": null,
-      "analysis": "RGM2215 leads Doakes22 by 28.2."
+      "analysis": "Doakes22 leads RGM2215 by 0.6."
     }
   ],
   "recentLines": [

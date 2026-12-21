@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-20T10:17:51.240092+00:00",
+  "generatedAt": "2026-12-21T12:08:08.455974+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "events": [
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Bryce Young",
+      "position": "QB",
+      "actual": 30.5,
+      "projected": 16.9941757,
+      "line": "SteelerFan9828 benched Bryce Young, who scored 30.5 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Eric Brotmann",
+      "player": "Dak Prescott",
+      "position": "QB",
+      "actual": 28.04,
+      "projected": 16.56459664,
+      "line": "Eric Brotmann benched Dak Prescott, who scored 28.0 anyway."
+    },
     {
       "type": "benched",
       "owner": "ESPNfan83795608",
@@ -11,6 +29,15 @@
       "actual": 25.0,
       "projected": 11.51564844,
       "line": "ESPNfan83795608 benched Khalil Shakir, who scored 25.0 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "espn88256878",
+      "player": "Pat Bryant",
+      "position": "WR",
+      "actual": 21.4,
+      "projected": 11.69547579,
+      "line": "espn88256878 benched Pat Bryant, who scored 21.4 anyway."
     },
     {
       "type": "benched",
@@ -23,75 +50,48 @@
     },
     {
       "type": "over",
-      "owner": "ESPNFAN6437471416",
-      "player": "DJ Moore",
+      "owner": "espn88256878",
+      "player": "Tetairoa McMillan",
       "position": "WR",
-      "actual": 29.3,
-      "projected": 12.99757457,
-      "line": "DJ Moore crushed his projection: 29.3 actual vs 13.0 projected, playing for ESPNFAN6437471416."
-    },
-    {
-      "type": "over",
-      "owner": "ESPNfan83795608",
-      "player": "Caleb Williams",
-      "position": "QB",
-      "actual": 32.54,
-      "projected": 16.79500353,
-      "line": "Caleb Williams crushed his projection: 32.5 actual vs 16.8 projected, playing for ESPNfan83795608."
+      "actual": 34.1,
+      "projected": 14.74346201,
+      "line": "Tetairoa McMillan crushed his projection: 34.1 actual vs 14.7 projected, playing for espn88256878."
     },
     {
       "type": "benched",
-      "owner": "RGM2215",
-      "player": "Jason Myers",
-      "position": "K",
-      "actual": 15.0,
-      "projected": 8.75037749,
-      "line": "RGM2215 benched Jason Myers, who scored 15.0 anyway."
+      "owner": "ESPNFAN6437471416",
+      "player": "Cam Skattebo",
+      "position": "RB",
+      "actual": 19.2,
+      "projected": 9.88685904,
+      "line": "ESPNFAN6437471416 benched Cam Skattebo, who scored 19.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "espn88256878",
+      "player": "Kyle Pitts Sr.",
+      "position": "TE",
+      "actual": 17.7,
+      "projected": 7.7570499,
+      "line": "espn88256878 benched Kyle Pitts Sr., who scored 17.7 anyway."
     },
     {
       "type": "benched",
       "owner": "espnfan7338848211",
-      "player": "Kyle Monangai",
-      "position": "RB",
-      "actual": 12.9,
-      "projected": 9.60893244,
-      "line": "espnfan7338848211 benched Kyle Monangai, who scored 12.9 anyway."
-    },
-    {
-      "type": "under",
-      "owner": "espn88256878",
-      "player": "Zach Charbonnet",
-      "position": "RB",
-      "actual": 7.7,
-      "projected": 19.7657218,
-      "line": "Zach Charbonnet bombed his projection: 7.7 actual vs 19.8 projected, playing for espn88256878."
-    },
-    {
-      "type": "over",
-      "owner": "82Cole47",
-      "player": "Josh Allen",
-      "position": "QB",
-      "actual": 32.54,
-      "projected": 21.48932475,
-      "line": "Josh Allen crushed his projection: 32.5 actual vs 21.5 projected, playing for 82Cole47."
-    },
-    {
-      "type": "over",
-      "owner": "Doakes22",
-      "player": "Luther Burden III",
+      "player": "Konata Mumpfield",
       "position": "WR",
-      "actual": 21.2,
-      "projected": 12.35967397,
-      "line": "Luther Burden III crushed his projection: 21.2 actual vs 12.4 projected, playing for Doakes22."
+      "actual": 16.9,
+      "projected": 10.67439331,
+      "line": "espnfan7338848211 benched Konata Mumpfield, who scored 16.9 anyway."
     },
     {
       "type": "under",
-      "owner": "RGM2215",
-      "player": "Cameron Dicker",
-      "position": "K",
-      "actual": 0.0,
-      "projected": 8.55258525,
-      "line": "Cameron Dicker bombed his projection: 0.0 actual vs 8.6 projected, playing for RGM2215."
+      "owner": "Eric Brotmann",
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "actual": 4.1,
+      "projected": 20.51625377,
+      "line": "CeeDee Lamb bombed his projection: 4.1 actual vs 20.5 projected, playing for Eric Brotmann."
     }
   ]
 }

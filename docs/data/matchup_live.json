@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:48:07.398694+00:00",
+  "generatedAt": "2026-12-24T15:35:59.110165+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "kconley5",
       "home": {
         "score": 0.0,
-        "projectedFinal": 138.6,
-        "winProbability": 0.57,
+        "projectedFinal": 137.1,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
           "Josh Allen",
-          "Quinshon Judkins",
           "Rome Odunze",
           "Tony Pollard",
           "Ka'imi Fairbairn",
           "Seahawks D/ST",
-          "Deebo Samuel Sr."
+          "Deebo Samuel Sr.",
+          "Braelon Allen"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -27,8 +27,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 123.0,
-        "winProbability": 0.43,
+        "projectedFinal": 124.2,
+        "winProbability": 0.44,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
@@ -37,8 +37,8 @@
           "Harold Fannin Jr.",
           "Jared Goff",
           "Jake Bates",
-          "49ers D/ST",
-          "Sean Tucker"
+          "Sean Tucker",
+          "Lions D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -52,7 +52,7 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 0.0,
-        "projectedFinal": 133.9,
+        "projectedFinal": 133.8,
         "winProbability": 0.54,
         "yetToPlay": [
           "Ja'Marr Chase",
@@ -96,7 +96,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 0.0,
-        "projectedFinal": 105.0,
+        "projectedFinal": 104.9,
         "winProbability": 0.41,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -115,7 +115,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 122.2,
+        "projectedFinal": 121.3,
         "winProbability": 0.59,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -140,7 +140,7 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 0.0,
-        "projectedFinal": 117.7,
+        "projectedFinal": 117.8,
         "winProbability": 0.54,
         "yetToPlay": [
           "Ashton Jeanty",
@@ -184,7 +184,7 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 0.0,
-        "projectedFinal": 114.2,
+        "projectedFinal": 114.1,
         "winProbability": 0.5,
         "yetToPlay": [
           "James Cook III",

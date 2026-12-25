@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:35:59.110165+00:00",
+  "generatedAt": "2026-12-25T11:41:49.802296+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -7,32 +7,40 @@
       "homeOwner": "82Cole47",
       "awayOwner": "kconley5",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 137.1,
-        "winProbability": 0.56,
+        "score": 4.0,
+        "projectedFinal": 131.7,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
           "Josh Allen",
           "Rome Odunze",
           "Tony Pollard",
-          "Ka'imi Fairbairn",
           "Seahawks D/ST",
           "Deebo Samuel Sr.",
           "Braelon Allen"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Ka'imi Fairbairn",
+          "actual": 4.0,
+          "projected": 9.4,
+          "delta": -5.4
+        },
+        "worstStarter": {
+          "name": "Ka'imi Fairbairn",
+          "actual": 4.0,
+          "projected": 9.4,
+          "delta": -5.4
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 124.2,
-        "winProbability": 0.44,
+        "score": 4.3,
+        "projectedFinal": 116.0,
+        "winProbability": 0.42,
         "yetToPlay": [
           "Bijan Robinson",
           "Derrick Henry",
-          "Nico Collins",
           "Tee Higgins",
           "Harold Fannin Jr.",
           "Jared Goff",
@@ -41,11 +49,21 @@
           "Lions D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Nico Collins",
+          "actual": 4.3,
+          "projected": 13.1,
+          "delta": -8.8
+        },
+        "worstStarter": {
+          "name": "Nico Collins",
+          "actual": 4.3,
+          "projected": 13.1,
+          "delta": -8.8
+        }
       },
       "familyName": null,
-      "analysis": "82Cole47 leads kconley5 by 0.0."
+      "analysis": "kconley5 leads 82Cole47 by 0.3."
     },
     {
       "homeOwner": "espnfan7338848211",
@@ -97,7 +115,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 104.9,
-        "winProbability": 0.41,
+        "winProbability": 0.42,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
@@ -114,9 +132,9 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 121.3,
-        "winProbability": 0.59,
+        "score": 14.1,
+        "projectedFinal": 118.0,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Jonathan Taylor",
           "CeeDee Lamb",
@@ -124,16 +142,25 @@
           "Isaiah Likely",
           "Matthew Golden",
           "KC Concepcion",
-          "C.J. Stroud",
           "Drew Stevens",
           "Browns D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "C.J. Stroud",
+          "actual": 14.1,
+          "projected": 17.4,
+          "delta": -3.3
+        },
+        "worstStarter": {
+          "name": "C.J. Stroud",
+          "actual": 14.1,
+          "projected": 17.4,
+          "delta": -3.3
+        }
       },
       "familyName": null,
-      "analysis": "SteelerFan9828 leads Eric Brotmann by 0.0."
+      "analysis": "Eric Brotmann leads SteelerFan9828 by 14.1."
     },
     {
       "homeOwner": "espn88256878",
@@ -163,7 +190,6 @@
         "winProbability": 0.46,
         "yetToPlay": [
           "Justin Jefferson",
-          "Saquon Barkley",
           "Brock Bowers",
           "Luther Burden III",
           "Christian Watson",
@@ -173,8 +199,18 @@
           "Raiders D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Saquon Barkley",
+          "actual": 0.0,
+          "projected": 0.0,
+          "delta": 0.0
+        },
+        "worstStarter": {
+          "name": "Saquon Barkley",
+          "actual": 0.0,
+          "projected": 0.0,
+          "delta": 0.0
+        }
       },
       "familyName": null,
       "analysis": "espn88256878 leads Doakes22 by 0.0."
@@ -185,7 +221,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 114.1,
-        "winProbability": 0.5,
+        "winProbability": 0.48,
         "yetToPlay": [
           "James Cook III",
           "Chase Brown",
@@ -202,9 +238,9 @@
         "worstStarter": null
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 115.1,
-        "winProbability": 0.5,
+        "score": 10.0,
+        "projectedFinal": 117.8,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Christian McCaffrey",
           "Malik Nabers",
@@ -212,16 +248,25 @@
           "Jameson Williams",
           "Josh Downs",
           "T.J. Hockenson",
-          "Texans D/ST",
           "Cameron Dicker",
           "Bo Nix"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Texans D/ST",
+          "actual": 10.0,
+          "projected": 7.3,
+          "delta": 2.7
+        },
+        "worstStarter": {
+          "name": "Texans D/ST",
+          "actual": 10.0,
+          "projected": 7.3,
+          "delta": 2.7
+        }
       },
       "familyName": null,
-      "analysis": "ESPNFAN6437471416 leads RGM2215 by 0.0."
+      "analysis": "RGM2215 leads ESPNFAN6437471416 by 10.0."
     }
   ],
   "recentLines": [

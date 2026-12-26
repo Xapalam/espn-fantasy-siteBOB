@@ -1,25 +1,97 @@
 {
-  "generatedAt": "2026-12-25T11:41:47.985158+00:00",
+  "generatedAt": "2026-12-26T11:10:54.802016+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "events": [
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "actual": 23.3,
+      "projected": 11.88557598,
+      "line": "ESPNfan83795608 benched Khalil Shakir, who scored 23.3 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "espn88256878",
+      "player": "Pat Bryant",
+      "position": "WR",
+      "actual": 27.1,
+      "projected": 12.70657879,
+      "line": "Pat Bryant crushed his projection: 27.1 actual vs 12.7 projected, playing for espn88256878."
+    },
+    {
+      "type": "benched",
+      "owner": "kconley5",
+      "player": "Emanuel Wilson",
+      "position": "RB",
+      "actual": 13.9,
+      "projected": 13.3064305,
+      "line": "kconley5 benched Emanuel Wilson, who scored 13.9 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "kconley5",
+      "player": "RJ Harvey",
+      "position": "RB",
+      "actual": 13.2,
+      "projected": 12.39855902,
+      "line": "kconley5 benched RJ Harvey, who scored 13.2 anyway."
+    },
+    {
+      "type": "under",
+      "owner": "ESPNfan83795608",
+      "player": "Caleb Williams",
+      "position": "QB",
+      "actual": 7.4,
+      "projected": 19.65270517,
+      "line": "Caleb Williams bombed his projection: 7.4 actual vs 19.7 projected, playing for ESPNfan83795608."
+    },
+    {
+      "type": "under",
+      "owner": "ESPNFAN6437471416",
+      "player": "Josh Jacobs",
+      "position": "RB",
+      "actual": 5.6,
+      "projected": 15.85273761,
+      "line": "Josh Jacobs bombed his projection: 5.6 actual vs 15.9 projected, playing for ESPNFAN6437471416."
+    },
     {
       "type": "under",
       "owner": "kconley5",
       "player": "Nico Collins",
       "position": "WR",
       "actual": 4.3,
-      "projected": 13.09063544,
-      "line": "Nico Collins bombed his projection: 4.3 actual vs 13.1 projected, playing for kconley5."
+      "projected": 13.01443769,
+      "line": "Nico Collins bombed his projection: 4.3 actual vs 13.0 projected, playing for kconley5."
     },
     {
       "type": "under",
-      "owner": "82Cole47",
-      "player": "Ka'imi Fairbairn",
+      "owner": "Doakes22",
+      "player": "Luther Burden III",
+      "position": "WR",
+      "actual": 5.2,
+      "projected": 13.1558416,
+      "line": "Luther Burden III bombed his projection: 5.2 actual vs 13.2 projected, playing for Doakes22."
+    },
+    {
+      "type": "over",
+      "owner": "ESPNfan83795608",
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "actual": 27.2,
+      "projected": 19.95092383,
+      "line": "Jaxon Smith-Njigba crushed his projection: 27.2 actual vs 20.0 projected, playing for ESPNfan83795608."
+    },
+    {
+      "type": "under",
+      "owner": "ESPNFAN6437471416",
+      "player": "Cairo Santos",
       "position": "K",
-      "actual": 4.0,
-      "projected": 9.41193538,
-      "line": "Ka'imi Fairbairn bombed his projection: 4.0 actual vs 9.4 projected, playing for 82Cole47."
+      "actual": 3.0,
+      "projected": 9.67679184,
+      "line": "Cairo Santos bombed his projection: 3.0 actual vs 9.7 projected, playing for ESPNFAN6437471416."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:10:57.073540+00:00",
+  "generatedAt": "2026-12-26T14:49:07.753818+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -33,7 +33,7 @@
       },
       "away": {
         "score": 4.3,
-        "projectedFinal": 110.8,
+        "projectedFinal": 110.7,
         "winProbability": 0.42,
         "yetToPlay": [
           "Derrick Henry",
@@ -67,7 +67,7 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 22.0,
-        "projectedFinal": 137.2,
+        "projectedFinal": 137.1,
         "winProbability": 0.63,
         "yetToPlay": [
           "Ja'Marr Chase",
@@ -205,7 +205,7 @@
       },
       "away": {
         "score": 23.5,
-        "projectedFinal": 90.0,
+        "projectedFinal": 90.6,
         "winProbability": 0.23,
         "yetToPlay": [
           "Justin Jefferson",

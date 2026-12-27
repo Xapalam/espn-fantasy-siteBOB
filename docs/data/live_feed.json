@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:10:54.802016+00:00",
+  "generatedAt": "2026-12-27T11:19:56.816847+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "events": [
@@ -11,6 +11,60 @@
       "actual": 23.3,
       "projected": 11.88557598,
       "line": "ESPNfan83795608 benched Khalil Shakir, who scored 23.3 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Joe Burrow",
+      "position": "QB",
+      "actual": 21.48,
+      "projected": 19.24905414,
+      "line": "SteelerFan9828 benched Joe Burrow, who scored 21.5 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Antonio Williams",
+      "position": "WR",
+      "actual": 21.3,
+      "projected": 9.27616313,
+      "line": "SteelerFan9828 benched Antonio Williams, who scored 21.3 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "RGM2215",
+      "player": "Tyler Warren",
+      "position": "TE",
+      "actual": 21.3,
+      "projected": 10.18298523,
+      "line": "RGM2215 benched Tyler Warren, who scored 21.3 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "espn88256878",
+      "player": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "actual": 21.2,
+      "projected": 9.83202087,
+      "line": "espn88256878 benched Jacory Croskey-Merritt, who scored 21.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "ESPNfan83795608",
+      "player": "Anthony Richardson Sr.",
+      "position": "QB",
+      "actual": 16.42,
+      "projected": 17.61259571,
+      "line": "ESPNfan83795608 benched Anthony Richardson Sr., who scored 16.4 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "espnfan7338848211",
+      "player": "Samaje Perine",
+      "position": "RB",
+      "actual": 31.6,
+      "projected": 15.97179156,
+      "line": "Samaje Perine crushed his projection: 31.6 actual vs 16.0 projected, playing for espnfan7338848211."
     },
     {
       "type": "over",
@@ -32,66 +86,12 @@
     },
     {
       "type": "benched",
-      "owner": "kconley5",
-      "player": "RJ Harvey",
-      "position": "RB",
-      "actual": 13.2,
-      "projected": 12.39855902,
-      "line": "kconley5 benched RJ Harvey, who scored 13.2 anyway."
-    },
-    {
-      "type": "under",
       "owner": "ESPNfan83795608",
-      "player": "Caleb Williams",
+      "player": "Jayden Daniels",
       "position": "QB",
-      "actual": 7.4,
-      "projected": 19.65270517,
-      "line": "Caleb Williams bombed his projection: 7.4 actual vs 19.7 projected, playing for ESPNfan83795608."
-    },
-    {
-      "type": "under",
-      "owner": "ESPNFAN6437471416",
-      "player": "Josh Jacobs",
-      "position": "RB",
-      "actual": 5.6,
-      "projected": 15.85273761,
-      "line": "Josh Jacobs bombed his projection: 5.6 actual vs 15.9 projected, playing for ESPNFAN6437471416."
-    },
-    {
-      "type": "under",
-      "owner": "kconley5",
-      "player": "Nico Collins",
-      "position": "WR",
-      "actual": 4.3,
-      "projected": 13.01443769,
-      "line": "Nico Collins bombed his projection: 4.3 actual vs 13.0 projected, playing for kconley5."
-    },
-    {
-      "type": "under",
-      "owner": "Doakes22",
-      "player": "Luther Burden III",
-      "position": "WR",
-      "actual": 5.2,
-      "projected": 13.1558416,
-      "line": "Luther Burden III bombed his projection: 5.2 actual vs 13.2 projected, playing for Doakes22."
-    },
-    {
-      "type": "over",
-      "owner": "ESPNfan83795608",
-      "player": "Jaxon Smith-Njigba",
-      "position": "WR",
-      "actual": 27.2,
-      "projected": 19.95092383,
-      "line": "Jaxon Smith-Njigba crushed his projection: 27.2 actual vs 20.0 projected, playing for ESPNfan83795608."
-    },
-    {
-      "type": "under",
-      "owner": "ESPNFAN6437471416",
-      "player": "Cairo Santos",
-      "position": "K",
-      "actual": 3.0,
-      "projected": 9.67679184,
-      "line": "Cairo Santos bombed his projection: 3.0 actual vs 9.7 projected, playing for ESPNFAN6437471416."
+      "actual": 13.42,
+      "projected": 13.68064673,
+      "line": "ESPNfan83795608 benched Jayden Daniels, who scored 13.4 anyway."
     }
   ]
 }

@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-27T11:19:56.816847+00:00",
+  "generatedAt": "2026-12-28T13:32:20.547297+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "events": [
+    {
+      "type": "benched",
+      "owner": "Doakes22",
+      "player": "George Pickens",
+      "position": "WR",
+      "actual": 31.3,
+      "projected": 14.50408457,
+      "line": "Doakes22 benched George Pickens, who scored 31.3 anyway."
+    },
     {
       "type": "benched",
       "owner": "ESPNfan83795608",
       "player": "Khalil Shakir",
       "position": "WR",
       "actual": 23.3,
-      "projected": 11.88557598,
+      "projected": 11.8855735,
       "line": "ESPNfan83795608 benched Khalil Shakir, who scored 23.3 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Emeka Egbuka",
+      "position": "WR",
+      "actual": 22.9,
+      "projected": 9.91389013,
+      "line": "SteelerFan9828 benched Emeka Egbuka, who scored 22.9 anyway."
     },
     {
       "type": "benched",
@@ -27,7 +45,7 @@
       "player": "Antonio Williams",
       "position": "WR",
       "actual": 21.3,
-      "projected": 9.27616313,
+      "projected": 9.27604446,
       "line": "SteelerFan9828 benched Antonio Williams, who scored 21.3 anyway."
     },
     {
@@ -45,53 +63,35 @@
       "player": "Jacory Croskey-Merritt",
       "position": "RB",
       "actual": 21.2,
-      "projected": 9.83202087,
+      "projected": 9.83204103,
       "line": "espn88256878 benched Jacory Croskey-Merritt, who scored 21.2 anyway."
     },
     {
       "type": "benched",
-      "owner": "ESPNfan83795608",
-      "player": "Anthony Richardson Sr.",
+      "owner": "Eric Brotmann",
+      "player": "Dak Prescott",
       "position": "QB",
-      "actual": 16.42,
-      "projected": 17.61259571,
-      "line": "ESPNfan83795608 benched Anthony Richardson Sr., who scored 16.4 anyway."
+      "actual": 19.88,
+      "projected": 17.98714337,
+      "line": "Eric Brotmann benched Dak Prescott, who scored 19.9 anyway."
     },
     {
-      "type": "over",
-      "owner": "espnfan7338848211",
-      "player": "Samaje Perine",
-      "position": "RB",
-      "actual": 31.6,
-      "projected": 15.97179156,
-      "line": "Samaje Perine crushed his projection: 31.6 actual vs 16.0 projected, playing for espnfan7338848211."
-    },
-    {
-      "type": "over",
-      "owner": "espn88256878",
-      "player": "Pat Bryant",
+      "type": "benched",
+      "owner": "ESPNFAN6437471416",
+      "player": "Rashee Rice",
       "position": "WR",
-      "actual": 27.1,
-      "projected": 12.70657879,
-      "line": "Pat Bryant crushed his projection: 27.1 actual vs 12.7 projected, playing for espn88256878."
+      "actual": 19.6,
+      "projected": 8.8318734,
+      "line": "ESPNFAN6437471416 benched Rashee Rice, who scored 19.6 anyway."
     },
     {
       "type": "benched",
-      "owner": "kconley5",
-      "player": "Emanuel Wilson",
-      "position": "RB",
-      "actual": 13.9,
-      "projected": 13.3064305,
-      "line": "kconley5 benched Emanuel Wilson, who scored 13.9 anyway."
-    },
-    {
-      "type": "benched",
-      "owner": "ESPNfan83795608",
-      "player": "Jayden Daniels",
-      "position": "QB",
-      "actual": 13.42,
-      "projected": 13.68064673,
-      "line": "ESPNfan83795608 benched Jayden Daniels, who scored 13.4 anyway."
+      "owner": "Doakes22",
+      "player": "Denzel Boston",
+      "position": "WR",
+      "actual": 18.9,
+      "projected": 11.58033143,
+      "line": "Doakes22 benched Denzel Boston, who scored 18.9 anyway."
     }
   ]
 }

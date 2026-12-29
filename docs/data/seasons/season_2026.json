@@ -474,13 +474,13 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": null,
           "currentSeason": {
-            "points": 50.3,
-            "pointsPerGame": 3.8692307692307697,
+            "points": 56.0,
+            "pointsPerGame": 4.0,
             "stats": {
-              "rushAtt": 59.0,
-              "rushYds": 267.0,
-              "rec": 14.0,
-              "recYds": 96.0
+              "rushAtt": 62.0,
+              "rushYds": 277.0,
+              "rec": 17.0,
+              "recYds": 113.0
             }
           },
           "priorSeason": {
@@ -561,19 +561,19 @@
           "name": "Jahmyr Gibbs",
           "position": "RB",
           "proTeam": "DET",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Gibbs has finished in the top 10 among running backs in yards per carry, routes, targets, receptions, touchdowns and fantasy points in each of his first three campaigns. In fact, his 38 touchdowns over the past two seasons are four more than any other player. Though Gibbs has finished as a top-three fantasy back in each of the past two years, he has yet to finish a season higher than seventh in touches. That very well could change this season with David Montgomery no longer in the mix. The 24-year-old Gibbs is one of the NFL's top playmakers in one of its best offenses. He's a strong option with the first pick of fantasy drafts.",
           "currentSeason": {
-            "points": 383.1,
-            "pointsPerGame": 29.46923076923077,
+            "points": 407.5,
+            "pointsPerGame": 29.107142857142858,
             "stats": {
-              "rushAtt": 286.0,
-              "rushYds": 1470.0,
-              "rushTD": 19.0,
-              "rec": 58.0,
-              "recYds": 561.0,
-              "recTD": 2.0,
-              "fumblesLost": 2.0
+              "rushAtt": 311.0,
+              "rushYds": 1564.0,
+              "rushTD": 20.0,
+              "rec": 62.0,
+              "recYds": 571.0,
+              "recTD": 3.0,
+              "fumblesLost": 3.0
             }
           },
           "priorSeason": {
@@ -814,7 +814,7 @@
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "proTeam": "SF",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Samuel reunited with the 49ers in July after solid yet unspectacular lone season in Washington. The former second-round pick cleared 85 touches and 800 scrimmage yards for the fifth consecutive season and finished 25th among receivers in fantasy points -- his third-career top-30 fantasy campaign. Samuel's role as a short-area target and occasional rusher gets the ball in his hands plenty (he's ranked in the top 15 among WRs in touches and RAC five years in a row), but it doesn't allow him much scoring upside (10 TDs over the last two years, and he's never cleared five end zone targets in one season). Now 30 years old, Samuel figures to resume his role as a short-area playmaker in Kyle Shanahan's highly-efficient offense. He's a fine late-round flier with WR3/flex upside.",
           "currentSeason": {
             "points": 134.6,
@@ -1368,7 +1368,7 @@
           "name": "Zach Charbonnet",
           "position": "RB",
           "proTeam": "SEA",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Charbonnet would've been entering his fourth NFL season as the clear lead back in Seattle, but a torn ACL during the team's playoff game against the 49ers has put his 2026 campaign in jeopardy. It's a tough break for the 2020 second-round NFL draft pick, who set career-high marks in touches (204) while ranking fifth among backs in rushing touchdowns (12) and carries inside the 5-yard line (16) last season. Charbonnet's minimal receiving role (career-low 24 targets) limited him to 11.3 fantasy points per game, however, and he has yet to deliver a top-20 fantasy campaign. Kenneth Walker III is gone, but first-round rookie Jadarian Price could very well cement himself a big offensive role by the time Charbonnet is healthy. The 25-year-old is worth only a late-round lottery ticket.",
           "currentSeason": {
             "points": 86.0,
@@ -1687,7 +1687,7 @@
           "name": "Drake London",
           "position": "WR",
           "proTeam": "ATL",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "London enters his fifth NFL season with eyes on finishing in the top 15 in fantasy points per game for the third season in a row. The 2022 first-round pick broke out with a 100-1,271-9 receiving line and a fifth-place finish in fantasy points (14th PPG) in 2024. Last season, he missed five games and fell to 19th in fantasy points, but he was actually better on a per-game basis (seventh) and was the top scorer among receivers three times between Weeks 6 and 10. London remains heavily targeted (career 28% share) and sees plenty of work near the goal line (25 end zone targets over the past two seasons). As long as one of Tua Tagovailoa or Michael Penix Jr. can play somewhat competent ball, the 25-year-old London shouldn't have trouble providing fringe-WR1 fantasy production.",
           "currentSeason": {
             "points": 204.7,
@@ -1786,13 +1786,13 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "LaPorta has settled in as one of the league's top tight ends, but the 2023 second-round pick simply hasn't been able to match the fantasy success he enjoyed as a rookie. Since posting an 86-889-10 receiving line in 17 games that first season, LaPorta has totaled a 100-1,215-10 line in 25 games over the past two seasons. LaPorta's 2025 campaign was cut short by a back injury, otherwise he was well on his way to his third straight top-10 fantasy campaign (he finished seventh in PPG). The 25-year-old joins Amon-Ra St. Brown, Jameson Williams and Jahmyr Gibbs as the clear \"Core Four\" targets in a good, pass-friendly Detroit offense, and is thus a solid fantasy TE1.",
           "currentSeason": {
-            "points": 136.7,
-            "pointsPerGame": 9.764285714285714,
+            "points": 142.2,
+            "pointsPerGame": 9.479999999999999,
             "stats": {
               "rushAtt": 1.0,
               "rushYds": 2.0,
-              "rec": 54.0,
-              "recYds": 585.0,
+              "rec": 57.0,
+              "recYds": 610.0,
               "recTD": 4.0
             }
           },
@@ -2041,7 +2041,7 @@
           "name": "Samaje Perine",
           "position": "RB",
           "proTeam": "CIN",
-          "injuryStatus": "ACTIVE",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Perine is expected to resume his role as Chase Brown's primary backup in Cincinnati. The veteran back played 31% of the Bengals' snaps last season, totaling 84 carries and 21 targets. He cleared 400 total yards for the fifth consecutive season, though he has yet to reach 200 touches in a single season in his career, nor has he produced a top-30 fantasy campaign. The 30-year-old has reached double-digit fantasy points three times over the last two seasons and would require a Brown injury in order to flirt with flex appeal. He can be left on waivers.",
           "currentSeason": {
             "points": 122.9,
@@ -2205,11 +2205,13 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Nabers is on the comeback trail after a torn ACL limited him to only four appearances last season. In 18 full games in his career, Nabers has a massive 35% target share (11.3 per game) and he's averaging 18.2 fantasy PPG. As a rookie, the 2024 sixth overall pick finished seventh or better among receivers in targets, receptions, yards and fantasy points despite missing two games and dealing with New York's offensive struggles. Nabers' massive target share allowed him a high floor, as he was a top-30 fantasy scorer in 13 of 15 games, including 10 straight to end the 2024 season. He essentially has a new quarterback (Jaxson Dart threw only three passes his way last season), a new coach (John Harbaugh), a new offensive playcaller (Matt Nagy) and is recovering from the knee, so there are a lot of variables here, but the 23-year-old still holds elite upside. A healthy Nabers should be valued as a mid-to-back-end WR1, but the potential for a slow start needs to be considered on draft day.",
           "currentSeason": {
-            "points": 207.1,
-            "pointsPerGame": 14.792857142857144,
+            "points": 213.7,
+            "pointsPerGame": 14.246666666666666,
             "stats": {
-              "rec": 84.0,
-              "recYds": 1011.0,
+              "rushAtt": 1.0,
+              "rushYds": 2.0,
+              "rec": 87.0,
+              "recYds": 1045.0,
               "recTD": 4.0,
               "fumblesLost": 1.0
             }
@@ -2297,14 +2299,14 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "The slow start to Williams' career is a thing of the past after the speedster delivered 1,000-plus-yard campaigns each of the past two seasons. After breaking out with a 22nd-place fantasy finish (25th PPG) in 2024, Williams set new career highs in targets, catches, yards and touchdowns en route to a 12th-place finish (19th PPG) last season. A lack of goal-line work (eight career end zone targets) and some drop woes (NFL-high eight in 2025) are drawbacks, but Williams' explosive-play ability has led him to finish sixth or better in yards per reception and yards per target each of the past two seasons. The 25-year-old remains one of Jared Goff's top targets in Detroit's high-scoring offense and is a fine fantasy WR3 target.",
           "currentSeason": {
-            "points": 196.7,
-            "pointsPerGame": 14.049999999999999,
+            "points": 212.7,
+            "pointsPerGame": 14.18,
             "stats": {
-              "rushAtt": 4.0,
-              "rushYds": 20.0,
+              "rushAtt": 5.0,
+              "rushYds": 26.0,
               "rushTD": 1.0,
-              "rec": 55.0,
-              "recYds": 917.0,
+              "rec": 61.0,
+              "recYds": 1011.0,
               "recTD": 7.0
             }
           },
@@ -2506,11 +2508,11 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": null,
           "currentSeason": {
-            "points": 57.1,
-            "pointsPerGame": 5.190909090909091,
+            "points": 58.1,
+            "pointsPerGame": 4.841666666666667,
             "stats": {
-              "rushAtt": 61.0,
-              "rushYds": 182.0,
+              "rushAtt": 63.0,
+              "rushYds": 192.0,
               "rushTD": 1.0,
               "rec": 13.0,
               "recYds": 79.0,
@@ -2815,12 +2817,12 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Likely signed with the Giants after four years of backing up Mark Andrews in Baltimore. Likely is reuniting with coach John Harbaugh and is finally expected to play a consistent offensive role. During his time in Baltimore, Likely was limited to 50% of the team's offensive snaps and never finished a season better than 20th among tight ends in snaps, routes, targets, catches, yards or fantasy PPG. His only extensive stretch with Andrews sidelined came back in 2023. During the seven-game span, Likely posted a 23-356-6 receiving line on a 16% target share and averaged a solid 13.5 fantasy PPG. The 26-year-old is obviously unproven, but his receiving skills in New York's ascending offense are enough to put him on the TE2 radar.",
           "currentSeason": {
-            "points": 207.3,
-            "pointsPerGame": 14.807142857142859,
+            "points": 229.9,
+            "pointsPerGame": 15.326666666666666,
             "stats": {
-              "rec": 73.0,
-              "recYds": 783.0,
-              "recTD": 9.0
+              "rec": 80.0,
+              "recYds": 879.0,
+              "recTD": 10.0
             }
           },
           "priorSeason": {
@@ -2902,7 +2904,7 @@
           "name": "Tank Dell",
           "position": "WR",
           "proTeam": "HOU",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Dell is on the comeback trail after suffering a devastating knee injury late in 2024 that cost him the entire 2025 season. It was a tough break for the 2023 third-round pick, who finished 18th among receivers in fantasy PPG as a rookie. While he wasn't quite as productive the next season, he was on pace for career highs in catches and yardage. The undersized Dell is certainly a question mark off the major injury, but, with Jayden Higgins out for the 2026 season, he has a path back to a role behind Nico Collins at some point this year. The 26-year-old will begin on injured reserve, but he'll be a fine end-of-bench stash once activated.",
           "currentSeason": {
             "points": 71.5,
@@ -3149,7 +3151,7 @@
           "name": "Bijan Robinson",
           "position": "RB",
           "proTeam": "ATL",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Robinson enters his fourth season having finished in the top five among running backs in carries, rushing yards, touches, yards and fantasy points in each of the past two seasons. Also a big factor as a receiver, he has ranked no lower than fifth at the position in routes, targets, receptions and receiving yards in his three pro seasons. In 2025, PFF tracked him with 86 forced missed tackles, which was easily the most among backs. The 24-year-old is in his prime and, though he has a new coach in Kevin Stefanski, his path to a massive offensive role remains clear. He's on the short list of players who should be considered with the first pick of your fantasy draft.",
           "currentSeason": {
             "points": 265.1,
@@ -3442,19 +3444,19 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Goff is entering his 10th NFL season, including his sixth with the Lions. The 2016 No. 1 draft pick has been extremely successful through the air over the past three seasons (4,500-plus yards and 30-plus touchdowns in all three), which has helped him to fantasy finishes of seventh, sixth and ninth. Of course, there's some survivorship bias here, as Goff's per-game finishes during the span are 15th, seventh and 12th. The reason for the limited fantasy output is a lack of rushing, as Goff has never cleared 108 rushing yards in a season and was held to 45 yards in 2025. Playing at his absolute ceiling as a passer and still no more than a fringe QB1, the 31-year-old is just a solid backup/occasional streaming option in fantasy.",
           "currentSeason": {
-            "points": 251.7,
-            "pointsPerGame": 17.97857142857143,
+            "points": 264.7,
+            "pointsPerGame": 17.64666666666667,
             "stats": {
-              "passAtt": 456.0,
-              "passCmp": 312.0,
-              "passYds": 3740.0,
-              "passTD": 24.0,
+              "passAtt": 488.0,
+              "passCmp": 336.0,
+              "passYds": 4015.0,
+              "passTD": 25.0,
               "int": 5.0,
               "rushAtt": 41.0,
               "rushYds": 58.0,
               "rushTD": 2.0,
               "recYds": 3.0,
-              "fumblesLost": 1.0
+              "fumblesLost": 2.0
             }
           },
           "priorSeason": {
@@ -3480,8 +3482,8 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": null,
           "currentSeason": {
-            "points": 129.0,
-            "pointsPerGame": 9.214285714285714,
+            "points": 133.0,
+            "pointsPerGame": 8.866666666666667,
             "stats": {}
           },
           "priorSeason": {
@@ -3581,8 +3583,8 @@
           "injuryStatus": null,
           "seasonOutlook": "Injuries have bred disappointing fantasy totals from the Lions' D/ST the past two seasons, as the team finished 12th and 17th despite what was a solid roster on paper. Fantasy managers should hope for better luck on that front, but at least the schedule will grant the Lions as good a chance to rebound as anything. They open with a home game against the Saints, have a trio of must-start matchups from Weeks 3-5 (NYJ, @CAR, @ARI) and one of the best second-half schedules.",
           "currentSeason": {
-            "points": 90.0,
-            "pointsPerGame": 6.428571428571429,
+            "points": 97.0,
+            "pointsPerGame": 6.466666666666667,
             "stats": {}
           },
           "priorSeason": {
@@ -3726,7 +3728,7 @@
           "name": "Chase Brown",
           "position": "RB",
           "proTeam": "CIN",
-          "injuryStatus": "OUT",
+          "injuryStatus": "ACTIVE",
           "seasonOutlook": "Brown is entering his fourth NFL season and third as Cincinnati's lead back. His 2025 season got off to a rocky start (10.1 fantasy points per game and one touchdown during his first seven games), but it turned around drastically down the stretch (21.2 points per game and 10 TDs during his final 10 games). The improvement coincided with Cincinnati's improved QB play, which should continue into 2026 with a healthy Joe Burrow. Brown has yet to finish a season higher than 16th in carries or rushing yards, but he has scored exactly 11 TDs and has finished fifth in receptions in each of the past two years, both of which have resulted in top-10 fantasy campaigns. The 26-year-old once again has minimal competition for touches in a very good Bengals offense. He's best valued as a fringe RB1.",
           "currentSeason": {
             "points": 184.7,
@@ -3818,14 +3820,14 @@
           "injuryStatus": "ACTIVE",
           "seasonOutlook": "Skattebo is a Year 2 breakout candidate following an impressive but injury-shortened rookie season. The fourth-round pick first played a significant offensive role in Week 2 and went on to average 16.0 carries, 4.7 targets and 96.3 yards while scoring six TDs during his six full games. His 19.1 fantasy points per game during the span would've ranked sixth over the full season. The 24-year-old enters 2026 with a new coach (John Harbaugh) and playcaller (Matt Nagy), but his competition for touches are Najee Harris and the same guys he beat out for work in 2025 (Tyrone Tracy Jr., Devin Singletary). Assuming his ankle heals up as expected, Skattebo will be on the RB2 radar with upside for more.",
           "currentSeason": {
-            "points": 136.1,
-            "pointsPerGame": 11.341666666666667,
+            "points": 140.4,
+            "pointsPerGame": 10.8,
             "stats": {
-              "rushAtt": 172.0,
-              "rushYds": 745.0,
+              "rushAtt": 177.0,
+              "rushYds": 761.0,
               "rushTD": 5.0,
-              "rec": 20.0,
-              "recYds": 156.0,
+              "rec": 22.0,
+              "recYds": 163.0,
               "fumblesLost": 2.0
             }
           },
@@ -4226,16 +4228,16 @@
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "proTeam": "DET",
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "seasonOutlook": "The only player in NFL history with 90-plus catches in each of his first five NFL seasons, St. Brown continues to assert himself as one of the league's best players. The 2021 fourth-round pick has finished exactly third among receivers in fantasy points three seasons in a row, ranking no lower than fourth in catches, yards and touchdowns each year. St. Brown actually enjoyed a career-high target share in 2025 (31.6%), which helped him to 13 top-20 fantasy outings. The 26-year-old has no added target competition and remains Jared Goff's clear No. 1 target. He should be off the board in the first round of your draft.",
           "currentSeason": {
-            "points": 263.4,
-            "pointsPerGame": 18.814285714285713,
+            "points": 278.8,
+            "pointsPerGame": 18.586666666666666,
             "stats": {
               "rushAtt": 2.0,
               "rushYds": 9.0,
-              "rec": 96.0,
-              "recYds": 1125.0,
+              "rec": 101.0,
+              "recYds": 1229.0,
               "recTD": 9.0
             }
           },
@@ -4355,7 +4357,7 @@
           "name": "Carnell Tate",
           "position": "WR",
           "proTeam": "TEN",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Tate was selected by the Titans with the fourth overall pick of April's draft. He didn't see a ton of volume at Ohio State, but he was efficient, averaging 13.1 yards per target (first in this rookie WR class) and 3.06 yards per route run (third) in 2025. He also paced the class in YPT for his career (11.6) and caught an impressive 75% of his targets during the 39-game span. Tate underwhelmed in the 40-yard dash at the combine (4.53 at 192 pounds), but he measured in with big hands and a large wingspan. Wide receivers selected in the top 10 handle, on average, one-quarter of their team's targets and generally deliver WR2/3 fantasy production. Cam Ward's development will be key here, but Tate's combination of talent and projected target volume is enough to make him an appealing WR3.",
           "currentSeason": {
             "points": 172.2,
@@ -4944,7 +4946,7 @@
           "name": "Mike Evans",
           "position": "WR",
           "proTeam": "SF",
-          "injuryStatus": "OUT",
+          "injuryStatus": "QUESTIONABLE",
           "seasonOutlook": "Evans signed with the 49ers after spending his first 12 NFL seasons with the Buccaneers. The future Hall of Famer famously opened his career with 11 consecutive 1,000-yard seasons, but that streak ended when he missed nine games due to injury last season. Even when active, Evans wasn't his usual, productive self, delivering only one weekly fantasy finish better than 23rd and none better than 11th. Now 33 years old, Evans is past his prime, but he's in line for a decent chunk of the targets, especially near the goal line, in Kyle Shanahan's high-scoring offense. Evans is best valued as a touchdown-dependent WR3/flex with more value in non-PPR formats.",
           "currentSeason": {
             "points": 145.6,
@@ -6281,19 +6283,84 @@
       "playoffTierType": "WINNERS_BRACKET",
       "home": {
         "teamId": 2,
-        "totalPoints": 0.0
+        "totalPoints": 124.84
       },
       "away": {
         "teamId": 7,
-        "totalPoints": 0.0
+        "totalPoints": 79.0
       },
-      "winner": "UNDECIDED"
+      "winner": "HOME"
     },
     {
       "matchupPeriodId": 16,
       "playoffTierType": "WINNERS_BRACKET",
       "home": {
         "teamId": 4,
+        "totalPoints": 134.6
+      },
+      "away": {
+        "teamId": 10,
+        "totalPoints": 102.6
+      },
+      "winner": "HOME"
+    },
+    {
+      "matchupPeriodId": 16,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "home": {
+        "teamId": 9,
+        "totalPoints": 82.78
+      },
+      "away": {
+        "teamId": 6,
+        "totalPoints": 111.86
+      },
+      "winner": "AWAY"
+    },
+    {
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "home": {
+        "teamId": 3,
+        "totalPoints": 127.3
+      },
+      "away": {
+        "teamId": 1,
+        "totalPoints": 90.7
+      },
+      "winner": "HOME"
+    },
+    {
+      "matchupPeriodId": 16,
+      "playoffTierType": "LOSERS_CONSOLATION_LADDER",
+      "home": {
+        "teamId": 8,
+        "totalPoints": 76.14
+      },
+      "away": {
+        "teamId": 5,
+        "totalPoints": 92.04
+      },
+      "winner": "AWAY"
+    },
+    {
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_BRACKET",
+      "home": {
+        "teamId": 2,
+        "totalPoints": 0.0
+      },
+      "away": {
+        "teamId": 4,
+        "totalPoints": 0.0
+      },
+      "winner": "UNDECIDED"
+    },
+    {
+      "matchupPeriodId": 17,
+      "playoffTierType": "WINNERS_CONSOLATION_LADDER",
+      "home": {
+        "teamId": 7,
         "totalPoints": 0.0
       },
       "away": {
@@ -6303,7 +6370,7 @@
       "winner": "UNDECIDED"
     },
     {
-      "matchupPeriodId": 16,
+      "matchupPeriodId": 17,
       "playoffTierType": "WINNERS_CONSOLATION_LADDER",
       "home": {
         "teamId": 9,
@@ -6316,27 +6383,27 @@
       "winner": "UNDECIDED"
     },
     {
-      "matchupPeriodId": 16,
+      "matchupPeriodId": 17,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
       "home": {
         "teamId": 3,
         "totalPoints": 0.0
       },
       "away": {
-        "teamId": 1,
+        "teamId": 5,
         "totalPoints": 0.0
       },
       "winner": "UNDECIDED"
     },
     {
-      "matchupPeriodId": 16,
+      "matchupPeriodId": 17,
       "playoffTierType": "LOSERS_CONSOLATION_LADDER",
       "home": {
         "teamId": 8,
         "totalPoints": 0.0
       },
       "away": {
-        "teamId": 5,
+        "teamId": 1,
         "totalPoints": 0.0
       },
       "winner": "UNDECIDED"
@@ -6350,7 +6417,7 @@
     "activatedDate": 1786630093003,
     "createdAsLeagueType": 3,
     "currentLeagueType": 0,
-    "currentMatchupPeriod": 16,
+    "currentMatchupPeriod": 17,
     "finalScoringPeriod": 17,
     "firstScoringPeriod": 1,
     "isActive": true,
@@ -6360,13 +6427,13 @@
     "isToBeDeleted": false,
     "isViewable": false,
     "isWaiverOrderEdited": false,
-    "latestScoringPeriod": 16,
+    "latestScoringPeriod": 17,
     "previousSeasons": [],
-    "requestedMatchupPeriodId": 16,
-    "standingsUpdateDate": 1798445203447,
+    "requestedMatchupPeriodId": 17,
+    "standingsUpdateDate": 1798534004072,
     "teamsJoined": 10,
-    "transactionScoringPeriod": 16,
-    "waiverLastExecutionDate": 1798445203358,
+    "transactionScoringPeriod": 17,
+    "waiverLastExecutionDate": 1798534004037,
     "waiverProcessStatus": {
       "2026-09-16T07:11:50.770+00:00": 2,
       "2026-09-23T07:53:44.335+00:00": 5,

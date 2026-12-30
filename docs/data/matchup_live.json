@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:05:53.855430+00:00",
+  "generatedAt": "2026-12-30T15:57:06.912948+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 0.0,
-        "projectedFinal": 132.3,
+        "projectedFinal": 132.7,
         "winProbability": 0.5,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
           "Josh Allen",
-          "Quinshon Judkins",
           "Rome Odunze",
           "Tony Pollard",
-          "Ka'imi Fairbairn",
-          "Seahawks D/ST",
-          "Deebo Samuel Sr."
+          "Deebo Samuel Sr.",
+          "Bills D/ST",
+          "Matt Gay",
+          "Audric Estime"
         ],
         "worstMistake": null,
         "bestStarter": null,

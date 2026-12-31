@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:57:06.912948+00:00",
+  "generatedAt": "2026-12-31T12:35:31.994052+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 0.0,
-        "projectedFinal": 132.7,
-        "winProbability": 0.5,
+        "projectedFinal": 133.3,
+        "winProbability": 0.51,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
@@ -17,9 +17,9 @@
           "Rome Odunze",
           "Tony Pollard",
           "Deebo Samuel Sr.",
+          "Jordan Addison",
           "Bills D/ST",
-          "Matt Gay",
-          "Audric Estime"
+          "Matt Gay"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -28,7 +28,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 132.0,
-        "winProbability": 0.5,
+        "winProbability": 0.49,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Kenneth Walker III",

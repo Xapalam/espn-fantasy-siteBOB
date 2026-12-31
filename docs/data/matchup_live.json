@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:35:31.994052+00:00",
+  "generatedAt": "2026-12-31T16:13:32.415772+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -27,7 +27,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 132.0,
+        "projectedFinal": 132.1,
         "winProbability": 0.49,
         "yetToPlay": [
           "Ja'Marr Chase",
@@ -96,7 +96,7 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 0.0,
-        "projectedFinal": 119.8,
+        "projectedFinal": 119.9,
         "winProbability": 0.55,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -115,7 +115,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 110.8,
+        "projectedFinal": 110.6,
         "winProbability": 0.45,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -184,7 +184,7 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 0.0,
-        "projectedFinal": 115.1,
+        "projectedFinal": 114.9,
         "winProbability": 0.54,
         "yetToPlay": [
           "James Cook III",

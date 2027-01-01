@@ -1,6 +1,43 @@
 {
-  "generatedAt": "2026-12-29T12:54:29.028006+00:00",
+  "generatedAt": "2027-01-01T13:01:46.324622+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
-  "events": []
+  "events": [
+    {
+      "type": "benched",
+      "owner": "SteelerFan9828",
+      "player": "Joe Burrow",
+      "position": "QB",
+      "actual": 32.6,
+      "projected": 20.5256586,
+      "line": "SteelerFan9828 benched Joe Burrow, who scored 32.6 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "espnfan7338848211",
+      "player": "Ja'Marr Chase",
+      "position": "WR",
+      "actual": 48.5,
+      "projected": 20.95918887,
+      "line": "Ja'Marr Chase crushed his projection: 48.5 actual vs 21.0 projected, playing for espnfan7338848211."
+    },
+    {
+      "type": "over",
+      "owner": "kconley5",
+      "player": "Derrick Henry",
+      "position": "RB",
+      "actual": 24.7,
+      "projected": 12.63215202,
+      "line": "Derrick Henry crushed his projection: 24.7 actual vs 12.6 projected, playing for kconley5."
+    },
+    {
+      "type": "over",
+      "owner": "espnfan7338848211",
+      "player": "Zay Flowers",
+      "position": "WR",
+      "actual": 22.9,
+      "projected": 15.03461463,
+      "line": "Zay Flowers crushed his projection: 22.9 actual vs 15.0 projected, playing for espnfan7338848211."
+    }
+  ]
 }

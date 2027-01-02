@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:31:31.073261+00:00",
+  "generatedAt": "2027-01-02T11:40:00.569280+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "espnfan7338848211",
       "home": {
         "score": 0.0,
-        "projectedFinal": 133.6,
-        "winProbability": 0.3,
+        "projectedFinal": 120.3,
+        "winProbability": 0.23,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Trey McBride",
@@ -27,8 +27,8 @@
       },
       "away": {
         "score": 71.4,
-        "projectedFinal": 174.6,
-        "winProbability": 0.7,
+        "projectedFinal": 173.3,
+        "winProbability": 0.77,
         "yetToPlay": [
           "Kenneth Walker III",
           "D'Andre Swift",
@@ -60,8 +60,8 @@
       "awayOwner": "ESPNfan83795608",
       "home": {
         "score": 42.3,
-        "projectedFinal": 123.7,
-        "winProbability": 0.53,
+        "projectedFinal": 123.9,
+        "winProbability": 0.5,
         "yetToPlay": [
           "Nico Collins",
           "Ladd McConkey",
@@ -87,8 +87,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 119.1,
-        "winProbability": 0.47,
+        "projectedFinal": 123.6,
+        "winProbability": 0.5,
         "yetToPlay": [
           "Jaxon Smith-Njigba",
           "Omarion Hampton",
@@ -96,9 +96,9 @@
           "Will Reichard",
           "Caleb Williams",
           "Blake Corum",
-          "Gunnar Helm",
-          "Saints D/ST",
-          "Jaylen Warren"
+          "Khalil Shakir",
+          "Chiefs D/ST",
+          "Juwan Johnson"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -112,8 +112,8 @@
       "awayOwner": "Eric Brotmann",
       "home": {
         "score": 0.0,
-        "projectedFinal": 120.7,
-        "winProbability": 0.55,
+        "projectedFinal": 107.4,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Breece Hall",
@@ -131,8 +131,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 110.6,
-        "winProbability": 0.45,
+        "projectedFinal": 91.1,
+        "winProbability": 0.4,
         "yetToPlay": [
           "Jonathan Taylor",
           "CeeDee Lamb",
@@ -156,8 +156,8 @@
       "awayOwner": "RGM2215",
       "home": {
         "score": 0.0,
-        "projectedFinal": 119.8,
-        "winProbability": 0.65,
+        "projectedFinal": 123.1,
+        "winProbability": 0.67,
         "yetToPlay": [
           "Ashton Jeanty",
           "Javonte Williams",
@@ -176,7 +176,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 92.0,
-        "winProbability": 0.35,
+        "winProbability": 0.33,
         "yetToPlay": [
           "Christian McCaffrey",
           "Malik Nabers",
@@ -200,8 +200,8 @@
       "awayOwner": "Doakes22",
       "home": {
         "score": 9.2,
-        "projectedFinal": 111.3,
-        "winProbability": 0.52,
+        "projectedFinal": 98.1,
+        "winProbability": 0.44,
         "yetToPlay": [
           "James Cook III",
           "Garrett Wilson",
@@ -216,20 +216,20 @@
         "bestStarter": {
           "name": "Chase Brown",
           "actual": 9.2,
-          "projected": 13.0,
-          "delta": -3.8
+          "projected": 13.1,
+          "delta": -3.9
         },
         "worstStarter": {
           "name": "Chase Brown",
           "actual": 9.2,
-          "projected": 13.0,
-          "delta": -3.8
+          "projected": 13.1,
+          "delta": -3.9
         }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 108.1,
-        "winProbability": 0.48,
+        "projectedFinal": 108.8,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Justin Jefferson",
           "Saquon Barkley",
